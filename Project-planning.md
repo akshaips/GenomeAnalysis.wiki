@@ -1,9 +1,9 @@
-#Project planning
-##Purpose
+# Project planning
+## Purpose
 The main objective of the paper is to reproduce the work on the paper “ Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT”. This includes, to analyse functionally annotate genome and mRNA transcripts to find differential expression in Leptospirillum ferriphilum in order to improve biomining process. Analysis of genome is to understand atmospheric nitrogen fixation and elucidated metabolic systems taking part in energy conservation, carbon fixation, pH homeostasis, heavy metal tolerance, the oxidative stress response, chemotaxis and motility, quorum sensing, and biofilm formation. In the paper mRNA transcript counts and protein concentrations were compared between cells grown in continuous culture using ferrous iron as the substrate and those grown in bioleaching cultures containing chalcopyrite (CuFeS2). This is to study the adaptations to the growth by enhanced production of reducing power, reduced carbon dioxide fixation and heavy metal resistance.
 
 
-##Basic Analysis
+## Basic Analysis
 
 The below tasks come under basic analysis:
 1.	Raw data collection and understanding it.
@@ -17,7 +17,7 @@ The below tasks come under basic analysis:
 7.	Reads alignment using BWA (~ 5 h (2 cores))
 8.	Mapping and counting RNA-seq reads, and analysing differential expression using Htseq (~ 8 h)
 
-##Extra analyses:
+## Extra analyses:
 The below tasks come under extra analysis:
 1.	Comparative genomics: comparison of genes in common with 1 or more species using MUMmerplot (< 5 min (1 core) * number of species)
 2.	Identification of other sequences within the genome (promoters, repeats, mobile elements, …)
