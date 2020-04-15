@@ -4,7 +4,9 @@ The objective of the analysis is to replicate the results and to add new results
 The software used for assembly is Canu, which supports assembly of PacBio read. The software does trimming of the data and correction on it. The trimmed reads of more than 1000 bp length and 0.045 fraction of overlap is used for assembly. The software performs quality assessment of the reads, therefore the raw reads are given as input without any quality assessment.
 
 The command used for canu is:
+
 `canu  -p LeptospirillumT -d LT-mix  genomeSize=2.5m stopOnReadQuality=false​ maxThreads=4 -pacbio-raw /home/akshaips/genome_analysis/raw_data/DNA/ERR2028???.fastq.gz`
+
 
 -p to set the file name prefix of intermediate and output files
 -d to set the directory name for the output files
