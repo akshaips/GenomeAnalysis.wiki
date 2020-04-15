@@ -41,8 +41,8 @@ To see the repeating region at the beginning of the contig, dotplot is generated
 
 It is important to remove this region. To find the location of repeats on the genes, NUCmer from MUMmer was used. The result of the NUCmer is used to identify the repeating region. This was later removed by samtools.
 
->>> nucmer -maxmatch -nosimplify LeptospirillumT.contigs.fasta LeptospirillumT.contigs.fasta
-
-show-coords -lrcTH out.delta > overlapping_coords.out
-
-samtools faidx largest_contig.fasta tig00000001:1-2546870 > largest_contig_after_trimming.fasta >>>
+> nucmer -maxmatch -nosimplify LeptospirillumT.contigs.fasta LeptospirillumT.contigs.fasta
+>
+> show-coords -lrcTH out.delta > overlapping_coords.out
+>
+> samtools faidx largest_contig.fasta tig00000001:1-2546870 > largest_contig_after_trimming.fasta
