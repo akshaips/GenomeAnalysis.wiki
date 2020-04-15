@@ -19,3 +19,30 @@ There were 215276 raw reads with 2998404754 bases having a coverage of 1199.36x.
 The final result contains 7 contigs, with largest one having 2567031 bases long. This is little shorter than the sequence from the article, which has 2569357 bases. The quality of the assembly is analysed in the later stages.
 
 # 2. Quality assessment (DNA assembly)
+
+The quality of the assembly is checked using Quast. This is important to do before going ahead with further analysis. Quast can be run with or without the reference genome, but works best with reference genome. The reference genome for our analysis is obtained from the article.
+
+The command used for quast is:
+
+> quast.py LeptospirillumT.contigs.fasta -R OBMB01.fasta -t 4
+
+-R takes the reference genome
+-t the number of threads used for the analysis
+
+The result shows that 2 contigs aligned with the reference genome but in two pieces and hence it was classified as misassembled. The rest 5 contigs are either did not align with anything and therefore would not be used for further analysis.
+
+The largest contig is aligned with reference genome and from the dot plot it shows that there are repeating regions. There is one in the starting of the genome, this might be due to overlapping of the circular genome. The other one is inverted one at the end of the sequence.
+
+## PIC
+
+To see the repeating region at the beginning of the contig, dotplot is generated for the largest contig with itself. It is seen that around ~20000 bp is repeating in the contig.
+
+## PIC
+
+It is important to remove this region. To find the location of repeats on the genes, NUCmer from MUMmer was used. The result of the NUCmer is used to identify the repeating region. This was later removed by samtools.
+
+>>> nucmer -maxmatch -nosimplify LeptospirillumT.contigs.fasta LeptospirillumT.contigs.fasta
+
+show-coords -lrcTH out.delta > overlapping_coords.out
+
+samtools faidx largest_contig.fasta tig00000001:1-2546870 > largest_contig_after_trimming.fasta <<<
