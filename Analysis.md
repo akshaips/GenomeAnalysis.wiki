@@ -45,4 +45,4 @@ It is important to remove this region. To find the location of repeats on the ge
 
 show-coords -lrcTH out.delta > overlapping_coords.out
 
-samtools faidx largest_contig.fasta tig00000001:1-2546870 > largest_contig_after_trimming.fasta <<<
+samtools faidx largest_contig.fasta tig00000001:1-2546870 > largest_contig_after_trimming.fasta >>>
