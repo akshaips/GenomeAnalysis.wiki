@@ -51,17 +51,12 @@ It is important to remove this region. To find the location of repeats on the ge
 >
 > samtools faidx largest_contig.fasta tig00000001:1-2546870 > largest_contig_after_trimming.fasta
 
-|Start 1 | End 1 | Start 2 | End 2 | Length of match 1 | Length of match 2 | Percentage match | Contig number | Contig number
-|
-|--------|-------|---------|-------|-------------------|-------------------|------------------|---------------|--------------
-|
-|1 | 20164 | 2546870 | 2567031 | 20164 | 20162 | 99.89 | tig00000001 | tig00000001
-|
-|2546870 | 2567031 | 1 | 20164 | 20162 | 20164 | 99.89 | tig00000001 | tig00000001
-|
+|Start 1 | End 1 | Start 2 | End 2 | Length of match 1 | Length of match 2 | Percentage match | Contig number | Contig number|
+|--------|-------|---------|-------|-------------------|-------------------|------------------|---------------|--------------|
+|1 | 20164 | 2546870 | 2567031 | 20164 | 20162 | 99.89 | tig00000001 | tig00000001|
+|2546870 | 2567031 | 1 | 20164 | 20162 | 20164 | 99.89 | tig00000001 | tig00000001|
 |1130099 | 1135576 | 1205517 | 1200041 | 5478 | 5477 | 99.93 | tig00000001 | tig00000001|
-|1200041 | 1205517 | 1135576 | 1130099 | 5477 | 5478 | 99.93 | tig00000001 | tig00000001
-|
+|1200041 | 1205517 | 1135576 | 1130099 | 5477 | 5478 | 99.93 | tig00000001 | tig00000001|
 
 
 The output of the samtools is used to create dotplot to see the result. 
