@@ -34,15 +34,23 @@ The result shows that 2 contigs aligned with the reference genome but in two pie
 The largest contig is aligned with reference genome and from the dot plot it shows that there are repeating regions. There is one in the starting of the genome, this might be due to overlapping of the circular genome. The other one is inverted one at the end of the sequence.
 
 ## PIC
+From the 2 contigs, the highlighed region shows the contig of length 42097, which is overlapping with the largest contig itself. Hence this was removed from further analysis.
+## PIC
 
 To see the repeating region at the beginning of the contig, dotplot is generated for the largest contig with itself. It is seen that around ~20000 bp is repeating in the contig.
 
 ## PIC
 
-It is important to remove this region. To find the location of repeats on the genes, NUCmer from MUMmer was used. The result of the NUCmer is used to identify the repeating region. This was later removed by samtools.
+It is important to remove this region. To find the location of repeats on the genes, NUCmer from MUMmer was used. The result of the NUCmer is used to identify the repeating region.This was later removed by samtools. 
 
 > nucmer -maxmatch -nosimplify LeptospirillumT.contigs.fasta LeptospirillumT.contigs.fasta
 >
 > show-coords -lrcTH out.delta > overlapping_coords.out
 >
 > samtools faidx largest_contig.fasta tig00000001:1-2546870 > largest_contig_after_trimming.fasta
+
+## TABLE
+
+The output of the samtools is used to create dotplot to see the result. 
+## PIC
+The result plot does not show repeats at the beginning or end of the sequence. Even though there are repeats in the middle of the sequence, they were kept as it is. The contig length decreased to 2546870 which is 22487 bp less than the largest contig from the paper. The output fasta is further used for annotation of genes.
