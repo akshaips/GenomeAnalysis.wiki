@@ -5,7 +5,7 @@ The software used for assembly is Canu, which supports assembly of PacBio read. 
 
 The command used for canu is:
 
-`canu  -p LeptospirillumT -d LT-mix  genomeSize=2.5m stopOnReadQuality=false​ maxThreads=4 -pacbio-raw /home/akshaips/genome_analysis/raw_data/DNA/ERR2028???.fastq.gz`
+> canu  -p LeptospirillumT -d LT-mix  genomeSize=2.5m stopOnReadQuality=false​ maxThreads=4 -pacbio-raw /home/akshaips/genome_analysis/raw_data/DNA/ERR2028???.fastq.gz> 
 
 
 -p to set the file name prefix of intermediate and output files
