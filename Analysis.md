@@ -1,3 +1,8 @@
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 # 1. Assembly
 The objective of the analysis is to replicate the results and to add new results to the data. Assembly is first step to understand and predict the mechanisms involved in an organism. Genome assembly is carried on the PacBio reads from the article Christel et al. This is the starting point of both this project and the article Christel et al. The assembled genome is then further used for predicting genes present and to functionally annotate the same.
 
