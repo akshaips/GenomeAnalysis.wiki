@@ -64,3 +64,5 @@ The output of the samtools is used to create dotplot to see the result.
 ![workflow](https://github.com/akshaips/GenomeAnalysis/blob/master/images/largest_contig_trimmed.jpeg)
 
 The result plot does not show repeats at the beginning or end of the sequence. Even though there are repeats in the middle of the sequence, they were kept as it is. The contig length decreased to 2546870 which is 22487 bp less than the largest contig from the paper. The output fasta is further used for annotation of genes.
+
+# 3. Annotation 
