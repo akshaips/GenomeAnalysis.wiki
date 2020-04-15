@@ -1,3 +1,0 @@
-Home
-Project planning
-Analysis
