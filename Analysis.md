@@ -8,11 +8,11 @@ The command used for canu is:
 > canu  -p LeptospirillumT -d LT-mix  genomeSize=2.5m stopOnReadQuality=false​ maxThreads=4 -pacbio-raw /home/akshaips/genome_analysis/raw_data/DNA/ERR2028???.fastq.gz
 
 
--p to set the file name prefix of intermediate and output files  
+_-p to set the file name prefix of intermediate and output files  
 -d to set the directory name for the output files  
 genomeSize is obtained from the paper and given as 2.5 million bases  
 stopOnReadQuality Canu evaluates the quality of the reads to be too low and stops the assembly, to avoid this it is set to FALSE  
-maxThreads determines the number of threads used by the software for calculation  
+maxThreads determines the number of threads used by the software for calculation_  
 
 There were 215276 raw reads with 2998404754 bases having a coverage of 1199.36x. After the quality check and trimming, there were 10774 reads with 132551771 bases having a coverage of 53.02. This shows that 95% of the data is omitted due to low quality, this my be due to experimental issues with sequencing and this was compensated by the large dataset which can cover the required genome size. 
 
@@ -26,8 +26,8 @@ The command used for quast is:
 
 > quast.py LeptospirillumT.contigs.fasta -R OBMB01.fasta -t 4
 
--R takes the reference genome  
--t the number of threads used for the analysis  
+_-R takes the reference genome  
+-t the number of threads used for the analysis_  
 
 The result shows that 2 contigs aligned with the reference genome but in two pieces and hence it was classified as misassembled. The rest 5 contigs are either did not align with anything and therefore would not be used for further analysis.
 
@@ -88,7 +88,7 @@ The command used for prokka is:
 
 > prokka --prefix lferr --addgenes --genus Leptospirillum --species ferriphilum --strain DSM_14647 --gram neg --usegenus --proteins Leptospirillum --rfam largest_contig_after_trimming.fasta --force --cpus 0
 
---prefix gives prefix names for the output files  
+_--prefix gives prefix names for the output files  
 --addgenes to identify gene name for the CDS  
 --genus input genus name for prokka  
 --species input species name for prokka  
@@ -98,4 +98,4 @@ The command used for prokka is:
 --proteins Fasta file of trusted proteins to first annotate from  
 --rfam tells Prokka to also search for ncRNA's+  
 --force deletes the output file, if already present before the analysis  
---cpus number of threads to use, 0 used the max amount available  
+--cpus number of threads to use, 0 used the max amount available_  
