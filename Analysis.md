@@ -54,6 +54,7 @@ To see the repeating region at the beginning of the contig, dotplot is generated
 
 It is important to remove this region. To find the location of repeats on the genes, NUCmer from MUMmer was used. The result of the NUCmer is used to identify the repeating region.This was later removed by samtools. 
 
+The command used for nucmer and samtools are:
 
 > nucmer -maxmatch -nosimplify LeptospirillumT.contigs.fasta LeptospirillumT.contigs.fasta
 >
@@ -80,3 +81,21 @@ The output of the samtools is used to create dotplot to see the result.
 The result plot does not show repeats at the beginning or end of the sequence. Even though there are repeats in the middle of the sequence, they were kept as it is. The contig length decreased to 2546870 which is 22487 bp less than the largest contig from the paper. The output fasta is further used for annotation of genes.
 
 # 3. Annotation 
+
+Annotation is the step to find the genes and to predict its function. It is one of the crucial steps, in order to understand the genes present in the organism, which will in turn help to predict the features of the organism such as ability to metabolize iron and other metals, acidophilic nature etc. Annotation locates the gene in the genome and this can be used to find coding region and its transcription product. The software used for annotation is Prokka, which can be then validated using Eggnoger.
+
+The command used for prokka is:
+
+> prokka --prefix lferr --addgenes --genus Leptospirillum --species ferriphilum --strain DSM_14647 --gram neg --usegenus --proteins Leptospirillum --rfam largest_contig_after_trimming.fasta --force --cpus 0
+
+--prefix gives prefix names for the output files
+--addgenes to identify gene name for the CDS
+--genus input genus name for prokka
+--species input species name for prokka 
+--strain input strain name for prokka
+--gram input for prokka whether the organism is gram-positive or gram-negative
+--usegenus input to specify to use genus specific database
+--proteins Fasta file of trusted proteins to first annotate from
+--rfam tells Prokka to also search for ncRNA's+
+--force deletes the output file, if already present before the analysis
+--cpus number of threads to use, 0 used the max amount available
