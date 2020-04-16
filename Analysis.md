@@ -68,7 +68,7 @@ It is important to remove this region. To find the location of repeats on the ge
 |1130099 | 1135576 | 1205517 | 1200041 | 5478 | 5477 | 99.93 | tig00000001 | tig00000001|
 |1200041 | 1205517 | 1135576 | 1130099 | 5477 | 5478 | 99.93 | tig00000001 | tig00000001|
 
-**Table 1.** Table showing important data from the analysis. It can be seen in the first entry, the starting region is repeated in the end. There are other repeats in the middle which are not removed, they might be random repeats or functionally important part of the genome.
+**Table 1.** Table showing important data from the analysis. It can be seen in the first entry, the starting region is repeated in the end. There are other repeats in the middle which are not removed, they might be random repeats or functionally important part of the genome. The complete table can be found [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/mummer/mummer_coord_data.csv)
 
 The output of the samtools is used to create dotplot to see the result. 
 
