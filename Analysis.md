@@ -35,7 +35,10 @@ The largest contig is aligned with reference genome and from the dot plot it sho
 
 ![workflow](https://github.com/akshaips/GenomeAnalysis/blob/master/images/Quast_output_paper_refe.jpeg)
 
-From the 2 contigs, the highlighed region shows the contig of length 42097, which is overlapping with the largest contig itself. Hence this was removed from further analysis.
+
+From the 2 contigs, the highlighed region shows the contig of length 42097, which is overlapping with the largest contig itself. Hence the smaller contig was removed from further analysis.
+
+The larger contig is extracted (![scipt](https://github.com/akshaips/GenomeAnalysis/blob/master/scripts/Extract_fasta_seq.py)) and used for to generate dotplot.
 
 ![workflow](https://github.com/akshaips/GenomeAnalysis/blob/master/images/largest_contig_canu_paper_refe.jpeg)
 
