@@ -142,11 +142,11 @@ The result shows that there are 2434 bidirectional blast hits, 75 one way hits a
 
 Comparing with the article results and EggNOG results, some of the hypothetical proteins have been annotated. In most of the cases the EggNOG results and prokka results from the article are matching. From the results it is interesting to note the important characteristics of the organism such as, metal resistance genes and metal transportation genes. There are multiple metal resistance genes and efflux pumps are present in the organism. Some results are.  
  
-|my gene|prokka annotationarticle gene|article prokka annotation|eggnog annotation|
+|my gene ID |prokka annotation|article gene ID|article prokka annotation|eggnog annotation|
 |----------------|-----------------------------------|---------------------------|-----------------|
-|CBNIABCL_02562 |hypothetical proteinLFTS_00132| uracil-DNA glycosylase, family 4|Uracil DNA glycosylase superfamily|
-|CBNIABCL_00625 |Cobalt-zinc-cadmium resistance protein CzcA|LFTS_02037 heavy metal efflux pump, CzcA family|AcrB/AcrD/AcrF family|
-|CBNIABCL_02373 |Copper-exporting P-type ATPase ALFTS_00313| Cu+-exporting ATPase|E1-E2 ATPase|
+|CBNIABCL_02562 |hypothetical protein|LFTS_00132| uracil-DNA glycosylase, family 4|Uracil DNA glycosylase superfamily|
+|CBNIABCL_00625 |Cobalt-zinc-cadmium resistance protein CzcA|LFTS_02037 |heavy metal efflux pump, CzcA family|AcrB/AcrD/AcrF family|
+|CBNIABCL_02373 |Copper-exporting P-type ATPase A |LFTS_00313| Cu+-exporting ATPase|E1-E2 ATPase|
 |CBNIABCL_00699|hypothetical protein|LFTS_01966|Cytochrome C and Quinol oxidase polypeptide I|heme-copper terminal oxidase activity|  
 
 **Table 2** Annotation of genes from the new analysis and from the article
