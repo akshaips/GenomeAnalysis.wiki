@@ -149,8 +149,8 @@ Comparing with the article results and EggNOG results, some of the hypothetical 
 |CBNIABCL_02373 |Copper-exporting P-type ATPase ALFTS_00313| Cu+-exporting ATPase|E1-E2 ATPase|
 |CBNIABCL_00699|hypothetical protein|LFTS_01966|Cytochrome C and Quinol oxidase polypeptide I|heme-copper terminal oxidase activity|
 
-_(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. Which is useful during RNA mapping and is present [here]())_
+_(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. Which is useful during RNA mapping and is present [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/EGGNoG/egg_nog_job_MM_wzm4hbmt_annotations.tsv))_
 
-Full results of the annotation is present in [here](). This will help in mapping differential expression data with the genome.
+Full results of the annotation is present in [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/Blast_output/blast_mapping.txt). This will help in mapping differential expression data with the genome.
 
 
