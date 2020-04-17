@@ -108,16 +108,23 @@ The results of prokka and EggNOG-mapper matches in majority of cases and also fo
 
 For to map our results and article results, BLAST+ is used. The standalone version is used in our case to perform bi-directional blast to map two genomes.  
 The steps for bidirectional blast includes, 
-1. Making database to search, the genes from article and genes from our analysis are made into two blast databases using this command. (These are run in two separate directories)
-> makeblastdb -in lferr.faa -input_type fasta -dbtype prot -hash_index # this is for our genes from prokka output
+
+1. Making database to search, the genes from article and genes from our analysis are made into two blast databases using this command. (These are run in two separate directories)  
+
+> makeblastdb -in lferr.faa -input_type fasta -dbtype prot -hash_index # this is for our genes from prokka output  
+
 > makeblastdb -in genes_from_article.fasta -input_type fasta -dbtype prot -hash_index #this is the output of above python code  
+
 -in is the input fasta file  
 -input_type  file format  
 -dbtype  type of database, the sequences are amino acid sequences hence prot  
 -hash_index  to index the output database  
+
 2. Our genes are searched against database of genes from article and vice versa. The commands used are.
-> blastp -db my_genes_db/lferr.faa -num_threads 8 -max_target_seqs 1 -query article_genes.fasta -out article_genes_against_my_genes.txt -evalue 0.001  -outfmt " 6 qseqid sseqid pident length qlen slen mismatch gapopen qstart qend sstart send evalue bitscore"
+> blastp -db my_genes_db/lferr.faa -num_threads 8 -max_target_seqs 1 -query article_genes.fasta -out article_genes_against_my_genes.txt -evalue 0.001  -outfmt " 6 qseqid sseqid pident length qlen slen mismatch gapopen qstart qend sstart send evalue bitscore"  
+
 > blastp -db article_genes_db/article_genes.fasta -num_threads 8 -max_target_seqs 1 -query article_genes.fasta -out article_genes_against_my_genes.txt -evalue 0.001  -outfmt " 6 qseqid sseqid pident length qlen slen mismatch gapopen qstart qend sstart send evalue bitscore"  
+
 The output is in table format and only the best hits (-max_target_seqs 1) are chosen.  
 -num_threads is for specifying number of threads to be used  
 -db is the database to search against  
@@ -126,7 +133,9 @@ The output is in table format and only the best hits (-max_target_seqs 1) are ch
 -outfmt is the type of output file. 6 specifies table with the parameters specified in quotes as output  
 -max_target_seqs number of output needed for each query sequences  
 -evalue specify the e-evalue  
+
 3.The output file from both blast output is mapped using this [script](https://github.com/akshaips/GenomeAnalysis/blob/master/scripts/check_validity_of_blast.py). The results from the scripts contain all the sequences having bidirectional hits, single way hits and which did not perform blast. The script is ran using  
+
 > python3 check_validity_of_blast.py my_genes_against_article.txt article_genes_against_my_genes.txt my_genes.faa article_genes.fasta egg_nog_job_MM_wzm4hbmt_annotations.tsv  
 
 
