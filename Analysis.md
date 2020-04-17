@@ -104,7 +104,7 @@ Pokka was ran and it identified 2586 genes of which 2523 codes for protein. The 
 
 The results from prokka is validated using EggNOG-mapper. In this project we have used the [online server](http://eggnog-mapper.embl.de/) on the output data given by prokka. The output of prokka containing all the proteins in nucleotide format is used as input for EggNOG-mapper.  
 
-The results of prokka and EggNOG-mapper matches in majority of cases and also for some proteins, EggNOG-mapper did not give any results. These results are to be compared with article data. From the dataset given by the article, lf_chrm.gbk file contains all the CDS (2541 CDS) and also their prokka annotation. These information is extracted from the file using this [code](https://github.com/akshaips/GenomeAnalysis/blob/master/scripts/extract_proteins_from_gbk.py). The sequences used for blast are amino acid sequences.  
+The results of prokka and EggNOG-mapper matches in majority of cases and also for some proteins, EggNOG-mapper did not give any results. These results are to be compared with article data. From the dataset given by the article, lf_chrm.gbk file contains all the CDS (2541 CDS) and also their prokka annotation. These information is extracted from the file using this [script](https://github.com/akshaips/GenomeAnalysis/blob/master/scripts/extract_proteins_from_gbk.py). The sequences used for blast are amino acid sequences.  
 
 For to map our results and article results, BLAST+ is used. The standalone version is used in our case to perform bi-directional blast to map two genomes.  
 The steps for bidirectional blast includes, 
