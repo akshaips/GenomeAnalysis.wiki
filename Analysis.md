@@ -138,5 +138,19 @@ The output is in table format and only the best hits (-max_target_seqs 1) are ch
 
 > python3 check_validity_of_blast.py my_genes_against_article.txt article_genes_against_my_genes.txt my_genes.faa article_genes.fasta egg_nog_job_MM_wzm4hbmt_annotations.tsv  
 
+The result shows that there are 2434 bidirectional blast hits, 75 one way hits and 14 of them did not find any blast results. The 14 genes are additional genes which are found in our analysis but not in the article. The function of the are not known (hypothetical protein). In the 75 hits there are 42 hypothetical protein and from 2434 proteins there are 1028 hypothetical proteins by prokka annotation.
+
+Comparing with the article results and EggNOG results, some of the hypothetical proteins have been annotated. In most of the cases the EggNOG results and prokka results from the article are matching. From the results it is interesting to note the important characteristics of the organism such as, metal resistance genes and metal transportation genes. There are multiple metal resistance genes and efflux pumps are present in the organism. Some results are.  
+ 
+|my gene|prokka annotationarticle gene|article prokka annotation|eggnog annotation|
+|----------------|-----------------------------------|---------------------------|-----------------|
+|CBNIABCL_02562 |hypothetical proteinLFTS_00132| uracil-DNA glycosylase, family 4|Uracil DNA glycosylase superfamily|
+|CBNIABCL_00625 |Cobalt-zinc-cadmium resistance protein CzcA|LFTS_02037 heavy metal efflux pump, CzcA family|AcrB/AcrD/AcrF family|
+|CBNIABCL_02373 |Copper-exporting P-type ATPase ALFTS_00313| Cu+-exporting ATPase|E1-E2 ATPase|
+|CBNIABCL_00699|hypothetical protein|LFTS_01966|Cytochrome C and Quinol oxidase polypeptide I|heme-copper terminal oxidase activity|
+
+_(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. Which is useful during RNA mapping and is present [here]())_
+
+Full results of the annotation is present in [here](). This will help in mapping differential expression data with the genome.
 
 
