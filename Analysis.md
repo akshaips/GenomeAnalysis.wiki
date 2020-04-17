@@ -104,12 +104,30 @@ Pokka was ran and it identified 2586 genes of which 2523 codes for protein. The 
 
 The results from prokka is validated using EggNOG-mapper. In this project we have used the [online server](http://eggnog-mapper.embl.de/) on the output data given by prokka. The output of prokka containing all the proteins in nucleotide format is used as input for EggNOG-mapper.  
 
-The results of prokka and EggNOG-mapper matches in majority of cases and also for some proteins, EggNOG-mapper did not give any results. These results are to be compared with article data. From the dataset given by the article, lf_chrm.gbk file contains all the CDS (2541 CDS) and also their prokka annotation. These information is extracted from the file using this code.
+The results of prokka and EggNOG-mapper matches in majority of cases and also for some proteins, EggNOG-mapper did not give any results. These results are to be compared with article data. From the dataset given by the article, lf_chrm.gbk file contains all the CDS (2541 CDS) and also their prokka annotation. These information is extracted from the file using this [code](https://github.com/akshaips/GenomeAnalysis/blob/master/scripts/extract_proteins_from_gbk.py). The sequences used for blast are amino acid sequences.  
 
-For to map our results and article results, BLAST+ is used. This 
+For to map our results and article results, BLAST+ is used. The standalone version is used in our case to perform bi-directional blast to map two genomes.  
+The steps for bidirectional blast includes, 
+1. Making database to search, the genes from article and genes from our analysis are made into two blast databases using this command. (These are run in two separate directories)
+> makeblastdb -in lferr.faa -input_type fasta -dbtype prot -hash_index # this is for our genes from prokka output
+> makeblastdb -in genes_from_article.fasta -input_type fasta -dbtype prot -hash_index #this is the output of above python code  
+-in is the input fasta file  
+-input_type  file format  
+-dbtype  type of database, the sequences are amino acid sequences hence prot  
+-hash_index  to index the output database  
+2. Our genes are searched against database of genes from article and vice versa. The commands used are.
+> blastp -db my_genes_db/lferr.faa -num_threads 8 -max_target_seqs 1 -query article_genes.fasta -out article_genes_against_my_genes.txt -evalue 0.001  -outfmt " 6 qseqid sseqid pident length qlen slen mismatch gapopen qstart qend sstart send evalue bitscore"
+> blastp -db article_genes_db/article_genes.fasta -num_threads 8 -max_target_seqs 1 -query article_genes.fasta -out article_genes_against_my_genes.txt -evalue 0.001  -outfmt " 6 qseqid sseqid pident length qlen slen mismatch gapopen qstart qend sstart send evalue bitscore"  
+The output is in table format and only the best hits (-max_target_seqs 1) are chosen.  
+-num_threads is for specifying number of threads to be used  
+-db is the database to search against  
+-out is the output file name  
+-query is the input query sequences  
+-outfmt is the type of output file. 6 specifies table with the parameters specified in quotes as output  
+-max_target_seqs number of output needed for each query sequences  
+-evalue specify the e-evalue  
+3.The output file from both blast output is mapped using this [script](https://github.com/akshaips/GenomeAnalysis/blob/master/scripts/check_validity_of_blast.py). The results from the scripts contain all the sequences having bidirectional hits, single way hits and which did not perform blast. The script is ran using  
+> python3 check_validity_of_blast.py my_genes_against_article.txt article_genes_against_my_genes.txt my_genes.faa article_genes.fasta egg_nog_job_MM_wzm4hbmt_annotations.tsv  
 
-The output from running Prokka was a folder with files of various formats with information on identified genes and their products. Prokka identified a total of 2588 genes of which 577 were labeled hypothetical proteins, meaning the sequence resembles a protein coding sequence but no function could be identified. These results were fairly good, even comparing with the annotation from the article where 2541 genes were identified of which 646 were labeled as hypothetical proteins. The reason for the difference in the number of genes identified could have been a difference in the settings of Prokka, a difference in the databases used to inform the annotation or a difference in the version of Prokka.
 
-In order to ensure that the annotation provided by Prokka was accurate, a different annotation software, called EggNOG-mapper, was applied on the genome. EggNOG does not identify genes in a sequence, rather it takes in a fasta file with identified genes and tries to assign functional annotation to them. EggNOG was used as an online tool rather than running it locally and it is available at http://eggnog-mapper.embl.de/.
 
-Finally, for later analyses it was necessary to map the new annotation to the annotation carried out by Christel et al but this information could also help in finding the correct function of all the proteins. To accomplish this, the BLAST+ command line application was used to compare every gene found in the new annotation with each gene from the annotation by Christel et al creating a list of corresponding genes. This list was then merged with the information from the EggNOG-mapper annotation so that the annotations could be easily compared.
