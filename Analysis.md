@@ -134,7 +134,7 @@ The output is in table format and only the best hits (-max_target_seqs 1) are ch
 -max_target_seqs number of output needed for each query sequences  
 -evalue specify the e-evalue  
 
-3.The output file from both blast output is mapped using this [script](https://github.com/akshaips/GenomeAnalysis/blob/master/scripts/check_validity_of_blast.py). The results from the scripts contain all the sequences having bidirectional hits, single way hits and which did not perform blast. The script is ran using  
+3. The output file from both blast output is mapped using this [script](https://github.com/akshaips/GenomeAnalysis/blob/master/scripts/check_validity_of_blast.py). The results from the scripts contain all the sequences having bidirectional hits, single way hits and which did not perform blast. The script is ran using  
 
 > python3 check_validity_of_blast.py my_genes_against_article.txt article_genes_against_my_genes.txt my_genes.faa article_genes.fasta egg_nog_job_MM_wzm4hbmt_annotations.tsv  
 
