@@ -147,7 +147,9 @@ Comparing with the article results and EggNOG results, some of the hypothetical 
 |CBNIABCL_02562 |hypothetical proteinLFTS_00132| uracil-DNA glycosylase, family 4|Uracil DNA glycosylase superfamily|
 |CBNIABCL_00625 |Cobalt-zinc-cadmium resistance protein CzcA|LFTS_02037 heavy metal efflux pump, CzcA family|AcrB/AcrD/AcrF family|
 |CBNIABCL_02373 |Copper-exporting P-type ATPase ALFTS_00313| Cu+-exporting ATPase|E1-E2 ATPase|
-|CBNIABCL_00699|hypothetical protein|LFTS_01966|Cytochrome C and Quinol oxidase polypeptide I|heme-copper terminal oxidase activity|
+|CBNIABCL_00699|hypothetical protein|LFTS_01966|Cytochrome C and Quinol oxidase polypeptide I|heme-copper terminal oxidase activity|  
+
+**Table 2** Annotation of genes from the new analysis and from the article
 
 _(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. Which is useful during RNA mapping and is present [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/EGGNoG/egg_nog_job_MM_wzm4hbmt_annotations.tsv))_
 
