@@ -232,7 +232,7 @@ The command for BWA is. (The command is looped for all the five variants)
 -r pos tells HTSeq that input file is sorted BAM file  
 -f format of the input file  
 
-The output result contains 10 files (since ran of 10, run only on 5 since they are file duplicates). Each result contains count of the genes expressed and also details about ambiguous match, low quality sequences, reads which are not aligned etc.  
+The analysis is only conducted for paired reads output of trimmomatic, since they contain most of the reads and also would contain high quality reads. The output result contains 10 files (since ran of 10, run only on 5 since they are file duplicates). Each result contains count of the genes expressed and also details about ambiguous match, low quality sequences, reads which are not aligned etc.  
 
 With the above reults, we can conduct differential expression analysis.  
 
