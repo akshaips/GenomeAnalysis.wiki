@@ -155,4 +155,18 @@ _(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. W
 
 Full results of the annotation is present in [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/Blast_output/blast_mapping.txt). This will help in mapping differential expression data with the genome.
 
+# RNA quality assessment
 
+As we analysed genome for identifying genes, these are not enough to understand how the organism survive on extreme conditions. To analyse how the organism uses its system for growth, Christel et al conducted growth experiments on Fe2+ containing continous culture and on culture grown on charcopyrite (CuFeS2). A differential expression analysis can be used to understand the role of genes and proteins in each condition for the growth of the organism. The RNA reads are available in the paper which are used for our analysis.  
+
+The first step of analysis is to remove illumina adapters from the reads, this can be done using trimmomatic. Since trimmed reads are provided in the paper, further analysis are carried out on these reads.  
+
+After trimming generally, the quality of trimming has to be assessed. Here, we can verify the quality of trimming by comparing raw-reeds and trimmed reads. FastQC is used for quality assessment.   
+
+The results are kept on different folders to seggregate easily.  
+The commands used are:  
+
+> fastqc -o fastqc_output -f fastq -t 4 /domus/h1/akshaips/genome_analysis/raw_data/RNA/*
+> fastqc -o fastqc_output -f fastq -t 4 /domus/h1/akshaips/genome_analysis/raw_data/RNA_trimmed_reads/*
+
+The output of FastQC contains result in HTML format. To collate the results, MultiQC is used. MultiQC combines the plot to a single plot, which are shown below.  
