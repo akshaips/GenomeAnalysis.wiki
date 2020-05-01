@@ -173,3 +173,10 @@ The commands used are:
 
 The output of FastQC contains result in HTML format. To collate the results, MultiQC is used. MultiQC combines the plot to a single plot, which are shown below.  
 
+![fastqc raw sequence quality](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_per_base_sequence_quality_plot_raw.png)  
+
+![fastqc trim sequence quality](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_per_base_sequence_quality_plot_trim.png)  
+
+![fastqc raw adapter content](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_adapter_content_plot_raw.png)  
+
+![fastqc raw adapter content](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_adapter_content_plot_trim.png)  
