@@ -204,9 +204,10 @@ The command for indexing is.
 
 -p the name of the output file, has to end with fasta    
 
-From the differential expression experiment we have 10 results. Only 5 of them are used since the other five were replicates (later it was found that they were multiple copies of the same file). The experimental files were mapped with SRA id from ncbi using Table3 in the paper.  
+From the differential expression experiment we have 10 results. Only 5 of them are used since the other five were replicates (later it was found that they were multiple copies of the same file). The experimental files were mapped with SRA id from ncbi using table 3 in the paper.  
 
 |      Experiment ID      | File ID  | Culture type|  
+|-------------------------|----------|-------------|
 |LNU-LXX9-Si00-CnA-P-B6-R1|ERR2036633|  Continuous |  
 |LNU-LXX-Si00-14C-P-R1    |ERR2036632|Batch,mineral|  
 |LNU-LXX-Si00-14B-P-R1    |ERR2036631|Batch,mineral|  
@@ -220,4 +221,6 @@ From the differential expression experiment we have 10 results. Only 5 of them a
 
 For each of the growth condition (5 Experiments), BWA is used. Since the output files are huge, these are piped to other tools directly.  
 
-The command for BWA is. (The command is looped for all the five variants. 
+The command for BWA is. (The command is looped for all the five variants)
+
+> 
