@@ -175,19 +175,19 @@ The output of FastQC contains result in HTML format. To collate the results, Mul
 
 ![fastqc raw sequence quality](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_per_base_sequence_quality_plot_raw.png)  
 
-## **Figure 5.** Graph showing the phred quality score for the raw reads for each position. The red line indicates bad scores and green for good scores. Many reads had good scores.  
+**Figure 5.** Graph showing the phred quality score for the raw reads for each position. The red line indicates bad scores and green for good scores. Many reads had good scores.  
 
 ![fastqc trim sequence quality](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_per_base_sequence_quality_plot_trim.png)  
 
-## **Figure 6.** Graph showing the phred quality score for the trimmed reads for each position. The quality seem to be improved and no results fall below score of 28.
+**Figure 6.** Graph showing the phred quality score for the trimmed reads for each position. The quality seem to be improved and no results fall below score of 28.
 
 ![fastqc raw adapter content](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_adapter_content_plot_raw.png)  
 
-## **Figure 7.** Graph showing the adapter content of the raw reads. It can be seen that, there is considerable amount of adapter in the reads.  
+**Figure 7.** Graph showing the adapter content of the raw reads. It can be seen that, there is considerable amount of adapter in the reads.  
 
 ![fastqc raw adapter content](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_adapter_content_plot_trim.png)  
 
-## **Figure 8.** Graph showing the adapter content of the trimmed reads. It shows that most of the adapter has been removed and a few sequences are present, which can be neglected.
+**Figure 8.** Graph showing the adapter content of the trimmed reads. It shows that most of the adapter has been removed and a few sequences are present, which can be neglected.
 
 
 It can be seen that trimming improved the quality of reads and removed most of the adapter content. Hence trimmed reads can be used for further analysis.
