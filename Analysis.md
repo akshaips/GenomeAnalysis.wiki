@@ -167,7 +167,9 @@ The results are kept on different folders to seggregate easily.
 The commands used are:  
 
 > fastqc -o fastqc_output -f fastq -t 4 /domus/h1/akshaips/genome_analysis/raw_data/RNA/*  
+
 > fastqc -o fastqc_output -f fastq -t 4 /domus/h1/akshaips/genome_analysis/raw_data/RNA_trimmed_reads/*  
+
 
 The output of FastQC contains result in HTML format. To collate the results, MultiQC is used. MultiQC combines the plot to a single plot, which are shown below.  
 
