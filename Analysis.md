@@ -191,3 +191,33 @@ The output of FastQC contains result in HTML format. To collate the results, Mul
 
 
 It can be seen that trimming improved the quality of reads and removed most of the adapter content. Hence trimmed reads can be used for further analysis.
+
+# RNA mapping
+
+Using trimmed reads, we can align/map to our genome and count the number of alignment on each gene. We can use Burrows Wheeler Alignment for this purpose, using BWA tool. The algorithm we can use is BWA-MEM, which is for sequences between 70bp to 1 Mbp in length. 
+
+The output of BWA produces alignement in SAM or BAM files, which can be sorted using samtools. This sorted alignment then can be used in HTSeq to get the count information of each gene. HTSeq requires GFF file, which is one of the output file of prokka (Remove all the fasta sequences in the GFF file). To produce alignment using BWA, we have to index our genome. The genome used here is output fna given by prokka.  
+
+The command for indexing is.  
+
+> bwa index -p index_file.fasta lferr.fna  
+
+-p the name of the output file, has to end with fasta    
+
+From the differential expression experiment we have 10 results. Only 5 of them are used since the other five were replicates (later it was found that they were multiple copies of the same file). The experimental files were mapped with SRA id from ncbi using Table3 in the paper.  
+
+|      Experiment ID      | File ID  | Culture type|  
+|LNU-LXX9-Si00-CnA-P-B6-R1|ERR2036633|  Continuous |  
+|LNU-LXX-Si00-14C-P-R1    |ERR2036632|Batch,mineral|  
+|LNU-LXX-Si00-14B-P-R1    |ERR2036631|Batch,mineral|  
+|LNU-LXX9-Si00-CnA-P-B1-R1|ERR2036630|  Continuous |  
+|LNU-LXX9-Si00-CnA-P-B7-R1|ERR2036629|  Continuous |  
+|LNU-LXX9-Si00-CnA-P-B6-R1|ERR2117292|  Continuous |  
+|LNU-LXX-Si00-14C-P-R1    |ERR2117291|Batch,mineral|  
+|LNU-LXX-Si00-14B-P-R1    |ERR2117290|Batch,mineral|  
+|LNU-LXX9-Si00-CnA-P-B1-R1|ERR2117289|  Continuous |  
+|LNU-LXX9-Si00-CnA-P-B7-R1|ERR2117288|  Continuous |  
+
+For each of the growth condition (5 Experiments), BWA is used. Since the output files are huge, these are piped to other tools directly.  
+
+The command for BWA is. (The command is looped for all the five variants. 
