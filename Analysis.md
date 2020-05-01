@@ -223,4 +223,19 @@ For each of the growth condition (5 Experiments), BWA is used. Since the output 
 
 The command for BWA is. (The command is looped for all the five variants)
 
-> 
+> bwa mem -t 8 ../index_file.fasta /domus/h1/akshaips/genome_analysis/raw_data/RNA_trimmed_reads/ERR2036629_P1.trim.fastq.gz /domus/h1/akshaips/genome_analysis/raw_data/RNA_trimmed_reads/ERR2036629_P2.trim.fastq.gz  | samtools sort | htseq-count -t CDS -i ID -f bam -s no -r pos - lferr_prokka_gff.gff > output_2036629.txt  
+
+-t on the bwa is for number of threads  
+-t on htseq is to count which has CDS feature  
+-i format of the identity identifier  
+-s no tells it to consider reads that map on the either strand, not just the correct one  
+-r pos tells HTSeq that input file is sorted BAM file  
+-f format of the input file  
+
+The output result contains 10 files (since ran of 10, run only on 5 since they are file duplicates). Each result contains count of the genes expressed and also details about ambiguous match, low quality sequences, reads which are not aligned etc.  
+
+With the above reults, we can conduct differential expression analysis.  
+
+# Differential expression analysis  
+
+
