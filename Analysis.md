@@ -274,8 +274,7 @@ Biofilm formation is another important feature of _L. ferriphilum_, this helps t
 
 **Figure 8.** Possible biofilm pathway from _Vibrio cholerae_
 
-![Biofilm Pseudomonas aeruginosa]
-(https://github.com/akshaips/GenomeAnalysis/blob/master/images/biofilm_pseudomonas_aeruginosa.png)  
+![Biofilm Pseudomonas aeruginosa](https://github.com/akshaips/GenomeAnalysis/blob/master/images/biofilm_pseudomonas_aeruginosa.png)  
 
 **Figure 8.** Possible biofilm pathway from _Pseudomonas aeruginosa_
 
