@@ -281,3 +281,22 @@ Biofilm formation is another important feature of _L. ferriphilum_, this helps t
 ![Biofilm Escherichia coli](https://github.com/akshaips/GenomeAnalysis/blob/master/images/biofilm_Escherichia_coli.png)  
 
 **Figure 8.** Possible biofilm pathway from _Escherichia coli_
+
+_L. ferriphilum_ contain genes for nitrogen fixation. It converts extracellular nitrite to ammonia, which is used up for the production of amino acids along with TCA cycle. This proves that how they survive on iron oxidation as energy source. This can be seen in the almost pathway.  
+
+![Nitrogen fixation](https://github.com/akshaips/GenomeAnalysis/blob/master/images/nitrogen_metabolish.png)  
+
+**Figure 8.** Possible nitrogen fixation pathway in _L. ferriphilum_.
+
+It was discussed that _L. ferriphilum_ colonize metal sulfide surfaces more efficiently than do the _Acidithio-
+bacilli_. This is made possible by motility and chemotaxis. This help them form biofilm on the metal ores, which will enhance the biomining activity. This was seen in the pathway.
+
+![Chemotaxis](https://github.com/akshaips/GenomeAnalysis/blob/master/images/chemotaxis.png)  
+
+**Figure 8.** Bacterial chemotaxis pathway  
+
+![Flageller assembly](https://github.com/akshaips/GenomeAnalysis/blob/master/images/flageller_assembly.png)  
+
+**Figure 8.** Pathway showing flageller assembly
+
+From these analysis, it can be seen that the annotation in the paper matches with our genes. This is not only giving the verification of the results but also deeper understanding of the mechanism inside _L. ferriphilum_.
