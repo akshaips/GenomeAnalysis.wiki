@@ -229,15 +229,56 @@ The command for BWA is. (The command is looped for all the five variants)
 
 -t on the bwa is for number of threads  
 -t on htseq is to count which has CDS feature  
--i format of the identity identifier  
+-i format of the identity identifier  ## 
 -s no tells it to consider reads that map on the either strand, not just the correct one  
 -r pos tells HTSeq that input file is sorted BAM file  
 -f format of the input file  
 
 The analysis is only conducted for paired reads output of trimmomatic, since they contain most of the reads and also would contain high quality reads. The output result contains 10 files (since ran of 10, run only on 5 since they are file duplicates). Each result contains count of the genes expressed and also details about ambiguous match, low quality sequences, reads which are not aligned etc.  
 
-With the above reults, we can conduct differential expression analysis.  
+With the above results, we can conduct differential expression analysis.  
 
 # Differential expression analysis  
 
+# Extra Analysis  
+## KEGG mapper  
 
+The genes present in out organism belongs to certain pathways, which can be analysed using KEGG mapper. The output of Eggnog contains the KEGG ID for the genes. These are extracted using this script. The output of the script is used as the input for the KEGG mapper.  
+
+This analysis is done to understand the capabilities of _L. ferriphilum_. It was shown that they survive in extreme pH and can survive in metal rich environment. _L. ferriphilum_ also forms biofilm, which is a crucial part in biomining. To analyse these features KEGG can be used to map our genes to established pathways.  
+
+The below results shows, presence of metal resistant and transporter genes. The resistance to metal is attained by metal efflux pumps in the organism, it can be seen that presence of heavy metal efflux systems for iron,copper,gold,cobalt etc makes the organism suitable for bio-mining activities. Efflux systems coupled with transporters helps in maintaining the concentration of metal content in the organism, which helps them to survive on these metals.
+
+K12346  SMF; metal iron transporter  
+K03322  mntH; manganese transport protein  
+K15727  czcB, cusB, cnrB; membrane fusion protein, heavy metal efflux system  
+K07798  cusB, silB; membrane fusion protein, copper/silver efflux system  
+K08168  tetB; MFS transporter, DHA2 family, metal-tetracycline-proton antiporter  
+K15725  czcC, cusC, cnrC; outer membrane protein, heavy metal efflux system  
+K07796  cusC, silC; outer membrane protein, copper/silver efflux system  
+K02014  TC.FEV.OM; iron complex outermembrane recepter protein  
+K19594  gesB, mexQ; gold/copper resistance efflux pump  
+K11326  nrsA, czcA; cation efflux system protein involved in nickel and cobalt tolerance  
+K02006 Cobalt/Nickel transporter  
+K02006 Nickel transporter  
+
+It was shown that these organisms can survive at extreme pH of 1.4-1.8. This is facilitated by proton pumps which pumps against the gradient to maintain the concentration within the organism. To maintain pH of 7, H+ antiporters pumps proton against the concentration, the analysis shows presence of H+ antiporter genes in the organism.  
+
+K08162  Drug:H+ antiporter-1 (12 spanner) (DHA1) family  
+K03446  Drug:H+ antiporter-2 (14 spanner) (DHA2) family  
+
+
+Biofilm formation is another important feature of _L. ferriphilum_, this helps to extract metals from their ores (In this case iron from chalcopyrite (CuFeS2)). The genes correspond to pathways in three organisms, which further proves the ability to form biofilm.
+
+![Biofilm Vibrio cholerae](https://github.com/akshaips/GenomeAnalysis/blob/master/images/biofilm_vibrio_cholerae.png)   
+
+**Figure 8.** Possible biofilm pathway from _Vibrio cholerae_
+
+![Biofilm Pseudomonas aeruginosa]
+(https://github.com/akshaips/GenomeAnalysis/blob/master/images/biofilm_pseudomonas_aeruginosa.png)  
+
+**Figure 8.** Possible biofilm pathway from _Pseudomonas aeruginosa_
+
+![Biofilm Escherichia coli](https://github.com/akshaips/GenomeAnalysis/blob/master/images/biofilm_Escherichia_coli.png)  
+
+**Figure 8.** Possible biofilm pathway from _Escherichia coli_
