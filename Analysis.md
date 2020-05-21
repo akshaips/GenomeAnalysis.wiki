@@ -299,4 +299,23 @@ bacilli_. This is made possible by motility and chemotaxis. This help them form 
 
 **Figure 8.** Pathway showing flageller assembly
 
-From these analysis, it can be seen that the annotation in the paper matches with our genes. This is not only giving the verification of the results but also deeper understanding of the mechanism inside _L. ferriphilum_.
+From these analysis, it can be seen that the annotation in the paper matches with our genes. This is not only giving the verification of the results but also deeper understanding of the mechanism inside _L. ferriphilum_.  
+
+## Comparative genomics  
+
+In this section, the genes of _L. ferriphilum_ and _L. ferrooxidans_ are compared to find the common genes in them. This would give us an idea about what these organisms have in common. The genome of _L. ferrooxidans_ is obtained from the accession number AP012342. Prokka is used to predict the genes present in them. Using the prokka annotation of  _L. ferriphilum_ and _L. ferrooxidans_, a bidirectional blast is ran using the same steps in the above analysis (Extra analysis : Annotation validation). The eggnog annotation of _L. ferriphilum_ is also used for validity of the analysis. Using the python script mentioned in the above analysis, the genes are compared.
+
+The results gave 1085 bi-directional hits, 291 single way hits and 427 genes having no hits on the _L. ferrooxidans_ genes. There are total of 1084 hypothetical proteins in _L. ferriphilum_ and 878 in _L. ferrooxidans_.  From the 1085 bi-directional hits, hypothetical proteins are removed. Which gave us 1034 genes with annotation. On a top level analysis, most of the genes have same annotated function in _L. ferriphilum_ and _L. ferrooxidans_ (There were very few with different functions, annotated by prokka).
+
+|my_gene|prokka|L_ferrooxidans_gene|prokka|eggnog annotation|
+|--------------|------------------------|--------------|------------------------|-----------------------------|
+|CBNIABCL_00110| Chromosomal replication initiator protein DnaA|DDCPAMKM_00001| Chromosomal replication initiator protein DnaA|it binds specifically double-stranded DNA at a 9 bp consensus (dnaA box) 5'-TTATC CA A CA A-3'. DnaA binds to ATP and to acidic phospholipids|
+|CBNIABCL_00051| Phosphoglycolate phosphatase|DDCPAMKM_00059| Phosphoglycolate phosphatase|HAD-hyrolase-like|
+|CBNIABCL_02113| Mercuric reductase|DDCPAMKM_00161| Mercuric reductase|cell redox homeostasis|
+|CBNIABCL_02537| DNA polymerase III subunit tau|DDCPAMKM_00227| Holliday junction ATP-dependent DNA helicase RuvB|DNA polymerase III is a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria. This DNA polymerase also exhibits 3' to 5' exonuclease activity|
+|CBNIABCL_02007| Ferrous-iron efflux pump FieF|DDCPAMKM_01749| Manganese efflux system protein MneS|Dimerisation domain of Zinc Transporter|
+|CBNIABCL_00217| Cation efflux system protein CusB|DDCPAMKM_00345| Cobalt-zinc-cadmium resistance protein CzcB|Belongs to the membrane fusion protein (MFP) (TC 8.A.1) family|
+|CBNIABCL_02522| Cobalt-zinc-cadmium resistance protein CzcA|DDCPAMKM_00241| Cobalt-zinc-cadmium resistance protein CzcA|AcrB/AcrD/AcrF family|
+|CBNIABCL_00216| Cobalt-zinc-cadmium resistance protein CzcA|DDCPAMKM_00346| Cobalt-zinc-cadmium resistance protein CzcA|transmembrane transporter activity|
+|CBNIABCL_02359| Nickel and cobalt resistance protein CnrB|DDCPAMKM_00428| Multidrug resistance protein MdtA|Biotin-lipoyl like|
+|CBNIABCL_02287| Na(+)/H(+) antiporter NhaH|DDCPAMKM_00098| K(+)/H(+) antiporter NhaP|Sodium/hydrogen exchanger family|
