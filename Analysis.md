@@ -307,7 +307,7 @@ In this section, the genes of _L. ferriphilum_ and _L. ferrooxidans_ are compare
 
 The results gave 1085 bi-directional hits, 291 single way hits and 427 genes having no hits on the _L. ferrooxidans_ genes. There are total of 1084 hypothetical proteins in _L. ferriphilum_ and 878 in _L. ferrooxidans_.  From the 1085 bi-directional hits, hypothetical proteins are removed. Which gave us 1034 genes with annotation. On a top level analysis, most of the genes have same annotated function in _L. ferriphilum_ and _L. ferrooxidans_ (There were very few with different functions, annotated by prokka).
 
-|my_gene|prokka|L_ferrooxidans_gene|prokka|eggnog annotation|
+|_L. ferriphilum_ gene|prokka annotation|_L. ferrooxidans_ gene|prokka annotation|_L. ferriphilum_ eggnog annotation|
 |--------------|------------------------|--------------|------------------------|-----------------------------|
 |CBNIABCL_00110| Chromosomal replication initiator protein DnaA|DDCPAMKM_00001| Chromosomal replication initiator protein DnaA|it binds specifically double-stranded DNA at a 9 bp consensus (dnaA box) 5'-TTATC CA A CA A-3'. DnaA binds to ATP and to acidic phospholipids|
 |CBNIABCL_00051| Phosphoglycolate phosphatase|DDCPAMKM_00059| Phosphoglycolate phosphatase|HAD-hyrolase-like|
@@ -319,3 +319,6 @@ The results gave 1085 bi-directional hits, 291 single way hits and 427 genes hav
 |CBNIABCL_00216| Cobalt-zinc-cadmium resistance protein CzcA|DDCPAMKM_00346| Cobalt-zinc-cadmium resistance protein CzcA|transmembrane transporter activity|
 |CBNIABCL_02359| Nickel and cobalt resistance protein CnrB|DDCPAMKM_00428| Multidrug resistance protein MdtA|Biotin-lipoyl like|
 |CBNIABCL_02287| Na(+)/H(+) antiporter NhaH|DDCPAMKM_00098| K(+)/H(+) antiporter NhaP|Sodium/hydrogen exchanger family|
+|CBNIABCL_01531|	 Nitrogenase iron protein|	DDCPAMKM_02427|	 Nitrogenase iron protein|	"The key enzymatic reactions in nitrogen fixation are catalyzed by the nitrogenase complex, which has 2 components the iron protein and the molybdenum-iron protein"|  
+
+From the above table, it can be seen that both the organisms have metal resistance genes and metal efflux pumps which helps them to withstand metal environment. With the help of genes for nitrogen fixation, they can produce energy and amino acids in such environment. Interestingly we can see Na(+)/H(+) antiporter in both the organisms, which depict that both the organisms can live in low pH conditions. These are the quick interesting factors in the comparison study. The compiled output file of blast analysis is present here. The output used for the above analysis after filtering is here.
