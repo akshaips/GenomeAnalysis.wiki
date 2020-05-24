@@ -151,7 +151,7 @@ Comparing with the article results and EggNOG results, some of the hypothetical 
 |CBNIABCL_02373 |Copper-exporting P-type ATPase A |LFTS_00313| Cu+-exporting ATPase|E1-E2 ATPase|
 |CBNIABCL_00699|hypothetical protein|LFTS_01966|Cytochrome C and Quinol oxidase polypeptide I|heme-copper terminal oxidase activity|  
 
-**Table 2** Annotation of genes from the new analysis and from the article
+**Table 2** Annotation of genes from the new analysis and from the article  
 
 _(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. Which is useful during RNA mapping and is present [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/EGGNoG/egg_nog_job_MM_wzm4hbmt_annotations.tsv))_
 
@@ -236,6 +236,8 @@ From the differential expression experiment we have 10 results. Only 5 of them a
 |LNU-LXX9-Si00-CnA-P-B1-R1|ERR2117289|  Continuous |  
 |LNU-LXX9-Si00-CnA-P-B7-R1|ERR2117288|  Continuous |  
 
+**Table 3** Data from the paper and corresponding information  
+
 For each of the growth condition (5 Experiments), BWA is used. Since the output files are huge, these are piped to other tools directly.  
 
 The command for BWA is. (The command is looped for all the five variants)
@@ -254,6 +256,27 @@ The analysis is only conducted for paired reads output of trimmomatic, since the
 With the above results, we can conduct differential expression analysis.  
 
 # 7. Differential expression analysis  
+
+In this section, differential expression analysis is conducted to find the difference in gene expression between the two conditions (continuous culture with iron and bioleaching cultures containing chalcopyrite(CuFeS2)) in which the organism have grown. For this analysis, output of htseq is used in a R package called DESeq2. The input for DESeq2 is created as from the [manual](https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf). The two input files for the DESeq2 are [table with conditon](https://github.com/akshaips/GenomeAnalysis/blob/master/images/deseq/condition_table.csv) and [count table](https://github.com/akshaips/GenomeAnalysis/blob/master/images/deseq/count_table.csv). The R script used for DESeq2 is [here](https://github.com/akshaips/GenomeAnalysis/blob/master/images/deseq/deseq2.r).  
+
+'out of 2518 with nonzero total read count  
+adjusted p-value < 0.1  
+LFC > 0 (up)       : 386, 15%  
+LFC < 0 (down)     : 381, 15%  
+outliers [1]       : 0, 0%  
+low counts [2]     : 98, 3.9%  
+(mean count < 9)  
+[1] see 'cooksCutoff' argument of ?results  
+[2] see 'independentFiltering' argument of ?results'  
+
+It is seen that arount ~760 genes are differentially expressed, which almost 1/3 of the total genes present in the organism. A PCA analysis is conducted to find the difference between them.  
+
+![PCA deseq](https://github.com/akshaips/GenomeAnalysis/blob/master/images/PCA_deseq2.png)  
+
+**Figure 11.** Data of PCA analysis from differential expression analysis on the two cultures.
+
+From the plot it is seen that 86% of the variance is covered by PC1, which tells about the difference between the two types of cultures. This supports differential expression of the organism in different conditions. 
+
 # 8. Result and discussion  
 
 # 9. Extra Analysis  
@@ -288,32 +311,32 @@ Biofilm formation is another important feature of _L. ferriphilum_, this helps t
 
 ![Biofilm Vibrio cholerae](https://github.com/akshaips/GenomeAnalysis/blob/master/images/biofilm_vibrio_cholerae.png)   
 
-**Figure 8.** Possible biofilm pathway from _Vibrio cholerae_
+**Figure 12.** Possible biofilm pathway from _Vibrio cholerae_
 
 ![Biofilm Pseudomonas aeruginosa](https://github.com/akshaips/GenomeAnalysis/blob/master/images/biofilm_pseudomonas_aeruginosa.png)  
 
-**Figure 8.** Possible biofilm pathway from _Pseudomonas aeruginosa_
+**Figure 13.** Possible biofilm pathway from _Pseudomonas aeruginosa_
 
 ![Biofilm Escherichia coli](https://github.com/akshaips/GenomeAnalysis/blob/master/images/biofilm_Escherichia_coli.png)  
 
-**Figure 8.** Possible biofilm pathway from _Escherichia coli_
+**Figure 14.** Possible biofilm pathway from _Escherichia coli_
 
 _L. ferriphilum_ contain genes for nitrogen fixation. It converts extracellular nitrite to ammonia, which is used up for the production of amino acids along with TCA cycle. This proves that how they survive on iron oxidation as energy source. This can be seen in the almost pathway.  
 
 ![Nitrogen fixation](https://github.com/akshaips/GenomeAnalysis/blob/master/images/nitrogen_metabolish.png)  
 
-**Figure 8.** Possible nitrogen fixation pathway in _L. ferriphilum_.
+**Figure 15.** Possible nitrogen fixation pathway in _L. ferriphilum_.
 
 It was discussed that _L. ferriphilum_ colonize metal sulfide surfaces more efficiently than do the _Acidithio-
 bacilli_. This is made possible by motility and chemotaxis. This help them form biofilm on the metal ores, which will enhance the biomining activity. This was seen in the pathway.
 
 ![Chemotaxis](https://github.com/akshaips/GenomeAnalysis/blob/master/images/chemotaxis.png)  
 
-**Figure 8.** Bacterial chemotaxis pathway  
+**Figure 16.** Bacterial chemotaxis pathway  
 
 ![Flageller assembly](https://github.com/akshaips/GenomeAnalysis/blob/master/images/flageller_assembly.png)  
 
-**Figure 8.** Pathway showing flageller assembly
+**Figure 17.** Pathway showing flageller assembly
 
 From these analysis, it can be seen that the annotation in the paper matches with our genes. This is not only giving the verification of the results but also deeper understanding of the mechanism inside _L. ferriphilum_.  
 
@@ -337,6 +360,8 @@ The results gave 1085 bi-directional hits, 291 single way hits and 427 genes hav
 |CBNIABCL_02287| Na(+)/H(+) antiporter NhaH|DDCPAMKM_00098| K(+)/H(+) antiporter NhaP|Sodium/hydrogen exchanger family|
 |CBNIABCL_01531|	 Nitrogenase iron protein|	DDCPAMKM_02427|	 Nitrogenase iron protein|	"The key enzymatic reactions in nitrogen fixation are catalyzed by the nitrogenase complex, which has 2 components the iron protein and the molybdenum-iron protein"|  
 
+**Table 4.**  Prokka annotation of _L. ferriphilum_ and _L. ferrooxidans_ and eggnog annotation of _L. ferrooxidans_  
+
 From the above table, it can be seen that both the organisms have metal resistance genes and metal efflux pumps which helps them to withstand metal environment. With the help of genes for nitrogen fixation, they can produce energy and amino acids in such environment. Interestingly we can see Na(+)/H(+) antiporter in both the organisms, which depict that both the organisms can live in low pH conditions. These are the quick interesting factors in the comparison study. The compiled output file of blast analysis is present [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/comparitive_genomics/compiled_blast_output.txt). The output used for the above analysis after filtering is [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/comparitive_genomics/curated_bi_directional_hits.txt).  
 
 ## 9.3 Annotation with other software, Blast2GO  
@@ -351,6 +376,6 @@ In this analysis, protein sequences of _L. ferriphilum_ is used for annotation. 
 |CBNIABCL_02007|635780UniRef90_D5E6U7 Cation diffusion facilitator family transporter n=2 Tax=Methanohalophilus mahii RepID=D5E6U7_METMS|P:cation transport; F:cation transmembrane transporter activity; C:integral component of membrane; P:transmembrane transport|Ferrous-iron efflux pump FieF|
 |CBNIABCL_01531|160352UniRef90_P06117 Nitrogenase iron protein n=916 Tax=root RepID=NIFH_BRADU|F:ATP binding; P:nitrogen fixation; F:nitrogenase activity; F:oxidoreductase activity; P:oxidation-reduction process|The key enzymatic reactions in nitrogen fixation are catalyzed by the nitrogenase complex, which has 2 components the iron protein and the molybdenum-iron protein|  
 
-**Table** Concise Blast2GO results and prokka results. The full results of Gene Ontology can be found in the files attached above.  
+**Table 5.** Concise Blast2GO results and prokka results. The full results of Gene Ontology can be found in the files attached above.  
 
 From the above results it can be seen that most of the protein annotation matches with prokka annotation. This validates the results of the annotation made for the genes using eggnog. It can be seen that H+ antiporters, metal efflux pumps and metal resistance genes are annotated by both prokka/eggnog and blast2go(interpro and GO) results. This validates the presence of these genes in the organisms.
