@@ -151,7 +151,7 @@ Comparing with the article results and EggNOG results, some of the hypothetical 
 |CBNIABCL_02373 |Copper-exporting P-type ATPase A |LFTS_00313| Cu+-exporting ATPase|E1-E2 ATPase|
 |CBNIABCL_00699|hypothetical protein|LFTS_01966|Cytochrome C and Quinol oxidase polypeptide I|heme-copper terminal oxidase activity|  
 
-**Table 2** Annotation of genes from the new analysis and from the article  
+**Table 2.** Annotation of genes from the new analysis and from the article  
 
 _(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. Which is useful during RNA mapping and is present [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/EGGNoG/egg_nog_job_MM_wzm4hbmt_annotations.tsv))_
 
@@ -236,7 +236,7 @@ From the differential expression experiment we have 10 results. Only 5 of them a
 |LNU-LXX9-Si00-CnA-P-B1-R1|ERR2117289|  Continuous |  
 |LNU-LXX9-Si00-CnA-P-B7-R1|ERR2117288|  Continuous |  
 
-**Table 3** Data from the paper and corresponding information  
+**Table 3.** Data from the paper and corresponding information  
 
 For each of the growth condition (5 Experiments), BWA is used. Since the output files are huge, these are piped to other tools directly.  
 
@@ -259,15 +259,15 @@ With the above results, we can conduct differential expression analysis.
 
 In this section, differential expression analysis is conducted to find the difference in gene expression between the two conditions (continuous culture with iron and bioleaching cultures containing chalcopyrite(CuFeS2)) in which the organism have grown. For this analysis, output of htseq is used in a R package called DESeq2. The input for DESeq2 is created as from the [manual](https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf). The two input files for the DESeq2 are [table with conditon](https://github.com/akshaips/GenomeAnalysis/blob/master/images/deseq/condition_table.csv) and [count table](https://github.com/akshaips/GenomeAnalysis/blob/master/images/deseq/count_table.csv). The R script used for DESeq2 is [here](https://github.com/akshaips/GenomeAnalysis/blob/master/images/deseq/deseq2.r).  
 
-'out of 2518 with nonzero total read count  
-adjusted p-value < 0.1  
-LFC > 0 (up)       : 386, 15%  
-LFC < 0 (down)     : 381, 15%  
-outliers [1]       : 0, 0%  
-low counts [2]     : 98, 3.9%  
-(mean count < 9)  
-[1] see 'cooksCutoff' argument of ?results  
-[2] see 'independentFiltering' argument of ?results'  
+>out of 2518 with nonzero total read count  
+>adjusted p-value < 0.1  
+>LFC > 0 (up)       : 386, 15%  
+>LFC < 0 (down)     : 381, 15%  
+>outliers [1]       : 0, 0%  
+>low counts [2]     : 98, 3.9%  
+>(mean count < 9)  
+>[1] see 'cooksCutoff' argument of ?results  
+>[2] see 'independentFiltering' argument of ?results  
 
 It is seen that arount ~760 genes are differentially expressed, which almost 1/3 of the total genes present in the organism. A PCA analysis is conducted to find the difference between them.  
 
