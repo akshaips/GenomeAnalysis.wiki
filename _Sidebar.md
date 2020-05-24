@@ -1,6 +1,6 @@
 Analysis  
-1. Assembly
-2. Quality assessment (DNA assembly) 
+1. [[Assembly|#Assembly]]
+2. [[Quality assessment (DNA assembly) |#Quality assessment (DNA assembly)]]
 3. Annotation  
     3.1Extra analysis : Annotation validation  
 4. Synteny analysis  
