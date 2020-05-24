@@ -279,6 +279,8 @@ From the plot it is seen that 86% of the variance is covered by PC1, which tells
 
 # 8. Result and discussion  
 
+In this study conducted on _L. ferriphilum_, the aim was to replicate and compare the results from the paper by Christel et al. From the study it was shown that majority of the results from the paper matches our study. The difference in the analysis and parameters used for analysis would count for changes in the results. The major change that can occur is during assembly of the genome and predicting the genes from it. It was seen that most of the genes from the paper can be seen in our analysis, but there are some genes which are exclusive to each analysis. From later analysis it can be seen that the major role playing genes and their expression is almost identical in both our study and from the paper. KEGG annotation shows presence of all the genes annotated from the paper and their importance in the organism. This gave better insight about how the organism is able to survive on extreme conditions such as metal concentrated, low Ph etc. In conclusion, the study gave us almost identical results, which validates both our method and studies and also the data from the paper.  
+
 # 9. Extra Analysis  
 ## 9.1 KEGG mapper  
 
