@@ -157,22 +157,22 @@ _(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. W
 
 Full results of the annotation is present in [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/Blast_output/blast_mapping.txt). This will help in mapping differential expression data with the genome.  
 
-# Synteny analysis  
+# 4 Synteny analysis  
 In this section, synteny of genes were analysed between _L. ferriphilum_ and _L. ferrooxidans_. From this it is possible to understand how the organisms have evolved differently. Full genome of both the organisms are used for the analysis. Satsuma2 was used to compare the synteny, from which it was visualized using MizBee.  
 
 ![mizbee LT_LF](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LF_mizbee.png) 
 
-**Figure** Mizbee graph for synteny between _L. ferriphilum_ and _L. ferrooxidans_.  
+**Figure 5.** Mizbee graph for synteny between _L. ferriphilum_ and _L. ferrooxidans_.  
 
 Synteny was then generated using Artemis. _L. ferriphilum_ genome is blasted against _L. ferrooxidans_. This output is used for visualization  
 
 ![mizbee LT_LF](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LF_artemis.png) 
 
-**Figure** Artemis graph for synteny between _L. ferriphilum_ and _L. ferrooxidans_.  
+**Figure 6.** Artemis graph for synteny between _L. ferriphilum_ and _L. ferrooxidans_.  
 
 From these images, it is easy to see the shuffling of genes between the two species. It is clear that the organisms have undergone good chunk of changes since they have split into two species. The blue lines in the artemis shows inversion of genes in the species.
 
-# RNA quality assessment
+# 5 RNA quality assessment
 
 As we analysed genome for identifying genes, these are not enough to understand how the organism survive on extreme conditions. To analyse how the organism uses its system for growth, Christel et al conducted growth experiments on Fe2+ containing continous culture and on culture grown on charcopyrite (CuFeS2). A differential expression analysis can be used to understand the role of genes and proteins in each condition for the growth of the organism. The RNA reads are available in the paper which are used for our analysis.  
 
@@ -192,24 +192,24 @@ The output of FastQC contains result in HTML format. To collate the results, Mul
 
 ![fastqc raw sequence quality](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_per_base_sequence_quality_plot_raw.png)  
 
-**Figure 5.** Graph showing the phred quality score for the raw reads for each position. The red line indicates bad scores and green for good scores. Many reads had good scores.  
+**Figure 7.** Graph showing the phred quality score for the raw reads for each position. The red line indicates bad scores and green for good scores. Many reads had good scores.  
 
 ![fastqc trim sequence quality](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_per_base_sequence_quality_plot_trim.png)  
 
-**Figure 6.** Graph showing the phred quality score for the trimmed reads for each position. The quality seem to be improved and no results fall below score of 28.
+**Figure 8.** Graph showing the phred quality score for the trimmed reads for each position. The quality seem to be improved and no results fall below score of 28.
 
 ![fastqc raw adapter content](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_adapter_content_plot_raw.png)  
 
-**Figure 7.** Graph showing the adapter content of the raw reads. It can be seen that, there is considerable amount of adapter in the reads.  
+**Figure 9.** Graph showing the adapter content of the raw reads. It can be seen that, there is considerable amount of adapter in the reads.  
 
 ![fastqc raw adapter content](https://github.com/akshaips/GenomeAnalysis/blob/master/images/fastqc_adapter_content_plot_trim.png)  
 
-**Figure 8.** Graph showing the adapter content of the trimmed reads. It shows that most of the adapter has been removed and a few sequences are present, which can be neglected.
+**Figure 10.** Graph showing the adapter content of the trimmed reads. It shows that most of the adapter has been removed and a few sequences are present, which can be neglected.
 
 
 It can be seen that trimming improved the quality of reads and removed most of the adapter content. Hence trimmed reads can be used for further analysis.
 
-# RNA mapping
+# 6 RNA mapping
 
 Using trimmed reads, we can align/map to our genome and count the number of alignment on each gene. We can use Burrows Wheeler Alignment for this purpose, using BWA tool. The algorithm we can use is BWA-MEM, which is for sequences between 70bp to 1 Mbp in length. 
 
