@@ -106,7 +106,7 @@ The results from prokka is validated using EggNOG-mapper. In this project we hav
 
 The results of prokka and EggNOG-mapper matches in majority of cases and also for some proteins, EggNOG-mapper did not give any results. These results are to be compared with article data. From the dataset given by the article, lf_chrm.gbk file contains all the CDS (2541 CDS) and also their prokka annotation. These information is extracted from the file using this [script](https://github.com/akshaips/GenomeAnalysis/blob/master/scripts/extract_proteins_from_gbk.py). The sequences used for blast are amino acid sequences.  
 
-## Extra analysis : Annotation validation  
+## 3.1 Extra analysis : Annotation validation  
 
 For to map our results and article results, BLAST+ is used. The standalone version is used in our case to perform bi-directional blast to map two genomes.  
 The steps for bidirectional blast includes, 
@@ -157,7 +157,7 @@ _(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. W
 
 Full results of the annotation is present in [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/Blast_output/blast_mapping.txt). This will help in mapping differential expression data with the genome.  
 
-# 4 Synteny analysis  
+# 4. Synteny analysis  
 In this section, synteny of genes were analysed between _L. ferriphilum_ and _L. ferrooxidans_. From this it is possible to understand how the organisms have evolved differently. Full genome of both the organisms are used for the analysis. Satsuma2 was used to compare the synteny, from which it was visualized using MizBee.  
 
 ![mizbee LT_LF](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LF_mizbee.png) 
@@ -172,7 +172,7 @@ Synteny was then generated using Artemis. _L. ferriphilum_ genome is blasted aga
 
 From these images, it is easy to see the shuffling of genes between the two species. It is clear that the organisms have undergone good chunk of changes since they have split into two species. The blue lines in the artemis shows inversion of genes in the species.
 
-# 5 RNA quality assessment
+# 5. RNA quality assessment
 
 As we analysed genome for identifying genes, these are not enough to understand how the organism survive on extreme conditions. To analyse how the organism uses its system for growth, Christel et al conducted growth experiments on Fe2+ containing continous culture and on culture grown on charcopyrite (CuFeS2). A differential expression analysis can be used to understand the role of genes and proteins in each condition for the growth of the organism. The RNA reads are available in the paper which are used for our analysis.  
 
@@ -209,7 +209,7 @@ The output of FastQC contains result in HTML format. To collate the results, Mul
 
 It can be seen that trimming improved the quality of reads and removed most of the adapter content. Hence trimmed reads can be used for further analysis.
 
-# 6 RNA mapping
+# 6. RNA mapping
 
 Using trimmed reads, we can align/map to our genome and count the number of alignment on each gene. We can use Burrows Wheeler Alignment for this purpose, using BWA tool. The algorithm we can use is BWA-MEM, which is for sequences between 70bp to 1 Mbp in length. 
 
@@ -253,10 +253,11 @@ The analysis is only conducted for paired reads output of trimmomatic, since the
 
 With the above results, we can conduct differential expression analysis.  
 
-# Differential expression analysis  
+# 7. Differential expression analysis  
+# 8. Result and discussion  
 
-# Extra Analysis  
-## KEGG mapper  
+# 9. Extra Analysis  
+## 9.1 KEGG mapper  
 
 The genes present in out organism belongs to certain pathways, which can be analysed using KEGG mapper. The output of Eggnog contains the KEGG ID for the genes. These are extracted using this script. The output of the script is used as the input for the KEGG mapper.  
 
@@ -316,7 +317,7 @@ bacilli_. This is made possible by motility and chemotaxis. This help them form 
 
 From these analysis, it can be seen that the annotation in the paper matches with our genes. This is not only giving the verification of the results but also deeper understanding of the mechanism inside _L. ferriphilum_.  
 
-## Comparative genomics  
+## 9.2 Comparative genomics  
 
 In this section, the genes of _L. ferriphilum_ and _L. ferrooxidans_ are compared to find the common genes in them. This would give us an idea about what these organisms have in common. The genome of _L. ferrooxidans_ is obtained from the accession number AP012342. Prokka is used to predict the genes present in them. Using the prokka annotation of  _L. ferriphilum_ and _L. ferrooxidans_, a bidirectional blast is ran using the same steps in the above analysis (Extra analysis : Annotation validation). The eggnog annotation of _L. ferriphilum_ is also used for validity of the analysis. Using the python script mentioned in the above analysis, the genes are compared.
 
@@ -338,7 +339,7 @@ The results gave 1085 bi-directional hits, 291 single way hits and 427 genes hav
 
 From the above table, it can be seen that both the organisms have metal resistance genes and metal efflux pumps which helps them to withstand metal environment. With the help of genes for nitrogen fixation, they can produce energy and amino acids in such environment. Interestingly we can see Na(+)/H(+) antiporter in both the organisms, which depict that both the organisms can live in low pH conditions. These are the quick interesting factors in the comparison study. The compiled output file of blast analysis is present [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/comparitive_genomics/compiled_blast_output.txt). The output used for the above analysis after filtering is [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/comparitive_genomics/curated_bi_directional_hits.txt).  
 
-## Annotation with other software, Blast2GO  
+## 9.3 Annotation with other software, Blast2GO  
 
 In this analysis, protein sequences of _L. ferriphilum_ is used for annotation. The prokka output of the _L. ferriphilum_ genome is used as input for Blast2GO. These sequences are blasted against uniref90 database locally, the information of 20 hits are kept for annotation. From the 2524 genes, only 1801 had hits against this protein database. These sequences are then mapped against GO database, for which 1330 sequences had results. The 2524 proteins were annotated using interpro scan, which annotates using protein families, domains and functional sites. The results of mapping and interpro are combined to one annotation to increase the confidence of the prediction. The full data obtained is [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/Blast2GO/blast2go_table.tsv).  
 
