@@ -1,6 +1,6 @@
 Analysis  
 1. [Assembly](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis)
-2. [Quality assessment (DNA assembly)  ](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis)
+2. [[Quality assessment (DNA assembly)  ]|[Quality assessment (DNA assembly) ]]
 3. Annotation  
     3.1Extra analysis : Annotation validation  
 4. Synteny analysis  
