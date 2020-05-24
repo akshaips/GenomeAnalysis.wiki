@@ -155,7 +155,22 @@ Comparing with the article results and EggNOG results, some of the hypothetical 
 
 _(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. Which is useful during RNA mapping and is present [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/EGGNoG/egg_nog_job_MM_wzm4hbmt_annotations.tsv))_
 
-Full results of the annotation is present in [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/Blast_output/blast_mapping.txt). This will help in mapping differential expression data with the genome.
+Full results of the annotation is present in [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/Blast_output/blast_mapping.txt). This will help in mapping differential expression data with the genome.  
+
+# Synteny analysis  
+In this section, synteny of genes were analysed between _L. ferriphilum_ and _L. ferrooxidans_. From this it is possible to understand how the organisms have evolved differently. Full genome of both the organisms are used for the analysis. Satsuma2 was used to compare the synteny, from which it was visualized using MizBee.  
+
+![mizbee LT_LF](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LF_mizbee.png) 
+
+**Figure** Mizbee graph for synteny between _L. ferriphilum_ and _L. ferrooxidans_.  
+
+Synteny was then generated using Artemis. _L. ferriphilum_ genome is blasted against _L. ferrooxidans_. This output is used for visualization  
+
+![mizbee LT_LF](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LF_artemis.png) 
+
+**Figure** Artemis graph for synteny between _L. ferriphilum_ and _L. ferrooxidans_.  
+
+From these images, it is easy to see the shuffling of genes between the two species. It is clear that the organisms have undergone good chunk of changes since they have split into two species. The blue lines in the artemis shows inversion of genes in the species.
 
 # RNA quality assessment
 
