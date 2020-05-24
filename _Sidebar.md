@@ -7,7 +7,7 @@ Analysis
 5. [RNA quality assessment](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#5-rna-quality-assessment) 
 6. [RNA mapping](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#6-rna-mapping) 
 7. [Differential expression analysis](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#differential-expression-analysis) 
-8. [Result and discussion]  
+8. [Result and discussion](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#8-result-and-discussion)   
 9. [Extra Analysis](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#extra-analysis)  
     9.1 [KEGG mapper](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#kegg-mapper)  
     9.2 [Comparative genomics](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#comparative-genomics)  
