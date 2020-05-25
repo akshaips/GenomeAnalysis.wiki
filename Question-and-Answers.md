@@ -62,3 +62,19 @@
   
 **3. Why do you think your assembly is better/worse than the public one?**  
   There was a repeated sequence in my assembly in the end and has been removed. But it is still present in the paper one, hence mine is slightly better in this aspect. Otherwise all the regions look similar.  
+
+## Annotation  
+**1. What types of features are detected by the software? Which ones are more reliable a priori?**  
+  The tool used for feature detection is prokka. It can identify features like CDS, rRNA, tRNA, signal peptide, genes, repeat region and misc RNA. Since the organism is prokaryote, we can rely on all the features by it.  
+
+**2. How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?**  
+  There are 2523 CDS, 111 signal peptides, 48 tRNA, 6 rRNA, 1 tmRNA, 8 misc RNA. The paper has 2486 CDS and 277 signal peptides but have same number of tRNA and rRNA.  
+
+**3. Why is it more difficult to do the functional annotation in eukaryotic genomes?**  
+  Because of the presence of exons and introns and multiple splicing of gene for a functional protein. It is hard to annotate since these protein can serve different function based on their splicing.  
+  
+**4. How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?**  
+  There are 1028 hypothetical protein, this is due to prokka could not find gene with sufficient similarity to derive the function. This can be overcome by denovo annotation using different methods which is done by eggnoger and [Blast2go](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#93-annotation-with-other-software-blast2go) (using interpro and gene ontology).  
+
+**5. How can you evaluate the quality of the obtained functional annotation?**  
+  The first method would be checking using consensus of all these methods (pfam, interpro, gene ontology, cluster of orthologes, eggnoger etc) to arrive at a conclusion. Or It can be done using comparing with known organism and doing a bi-directional blast to find the genes which hit both the ways. This validates the result of our genes.  
