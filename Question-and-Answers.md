@@ -110,3 +110,7 @@
 
 **6. Do you see big differences between replicates?**  
   There is change in the biological replicates but it does not differ much, but i contributes to the 9% of the changes in overall. The technical replicates which are considered are just copy of the same data, hence not considered for analysis.  
+
+## Post-mapping analyses  
+**1. What is the structure of a SAM file, and how does it relate to a BAM file?**  
+  SAM file contains header for the read and name and position of the read on the reference sequence. It includes quality of the mapping, the sequence and quality score for the sequence. The BAM file is compressed version of SAM file.  
