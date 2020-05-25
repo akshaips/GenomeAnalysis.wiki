@@ -114,3 +114,27 @@
 ## Post-mapping analyses  
 **1. What is the structure of a SAM file, and how does it relate to a BAM file?**  
   SAM file contains header for the read and name and position of the read on the reference sequence. It includes quality of the mapping, the sequence and quality score for the sequence. The BAM file is compressed version of SAM file.  
+
+## Read counting  
+**1. What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?**  
+  The expression count varies from 0 to ~350000 per gene and almost all the genes are expressed. The count information to say whether the gene is expressed depends on the treshold we keep, if gene with lower count is considered for analysis, most of the genes can be said to be expressed. If genes which are highly expressed is the requirement, small count with a treshold can be said to be not expressed.  
+
+
+## Expression analyses  
+**1. If your expression results differ from those in the published article, why could it be?**  
+  The expression data seems promising from the analysis using KEGG, where all the genes from the paper could be found. But if the data differs, it could be due to parameters set to remove low quality reads, the reference genome which was produced which might be missing the genes to get the RNA data to get mapped.  
+
+**2. How do the different samples and replicates cluster together?**  
+  The replicates seem to be clusterd together with only 9% of the data variance. And the samples from different condition vary by 86%, which is a promising result.  
+
+**3. What effect and implications has the p-value selection in the expression results?**  
+  The selection of p-value depends upon the stringency on the output. If two cultures with very small changes in the experimental condition should be treated with a higher p-value to find any difference. Else if major difference have to be analysed or showcased, lower p-value can be used.  
+
+**4. What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?**  
+  q-value tells about the p-value after takeing FDR into account, which is important in case of multiple testing. If there are multiple tests involved, q-value has to be considered.  
+
+**5. Do you need a normalization step? What would you normalize against? Does DESeq do it?**  
+  DESeq takes care of the normalization, hence raw data can be provided as input. Normalization is carried out as the number of genes in different conditions are different, the data has to be normalized.  
+
+**6. What would you do to increase the statistical power of your expression analysis?**  
+  Technical replicates can improve statistical power to an extend and can get void of technical errors. But to increase the power drastically, biological replicates are needed.  
