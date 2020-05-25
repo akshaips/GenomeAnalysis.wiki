@@ -23,6 +23,6 @@
   5. [Annotation](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#annotation)  
   6. [Homology search](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#homology-search)  
   7. [Mapping](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#mapping)  
-  8. [Post-mapping analyses]()  
+  8. [Post-mapping analyses](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#post-mapping-analyses)  
   9. [Read counting]()  
   10. [Expression analyses]()  
