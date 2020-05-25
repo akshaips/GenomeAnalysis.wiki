@@ -20,7 +20,7 @@
   2. [Reads preprocessing](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#reads-preprocessing)  
   3. [Genome and Metagenome Assembly](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#genome-and-metagenome-assembly)  
   4. [Assembly evaluation](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#assembly-evaluation)  
-  5. [Annotation]()  
+  5. [Annotation](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#annotation)  
   6. [Homology search]()  
   7. [Mapping]()  
   8. [Post-mapping analyses]()  
