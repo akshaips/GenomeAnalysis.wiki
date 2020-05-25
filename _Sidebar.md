@@ -12,3 +12,15 @@ Analysis
     9.1 [KEGG mapper](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#kegg-mapper)  
     9.2 [Comparative genomics](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#comparative-genomics)  
     9.3 [Annotation with other software, Blast2GO](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#annotation-with-other-software-blast2go)  
+
+## Question and Answers  
+  1. [FastQC](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#fastqc)  
+  2. [Reads preprocessing](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#reads-preprocessing)  
+  3. [Genome and Metagenome Assembly]()  
+  4. [Assembly evaluation]()  
+  5. [Annotation]()  
+  6. [Homology search]()  
+  7. [Mapping]()  
+  8. [Post-mapping analyses]()  
+  9. [Read counting]()  
+  10. [Expression analyses]()  
