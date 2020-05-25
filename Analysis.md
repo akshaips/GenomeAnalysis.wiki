@@ -275,7 +275,7 @@ It is seen that arount ~760 genes are differentially expressed, which almost 1/3
 
 **Figure 11.** Data of PCA analysis from differential expression analysis on the two cultures.
 
-From the plot it is seen that 86% of the variance is covered by PC1, which tells about the difference between the two types of cultures. This supports differential expression of the organism in different conditions. 
+From the plot it is seen that 86% of the variance is covered by PC1, which tells about the difference between the two types of cultures. This supports differential expression of the organism in different conditions. The PC2 having 9% of the variation explain about, how different they are between the samples. This suggests that, majority of the difference is between the cultures and there is a small fraction of difference between samples due to experimental conditions, environmental conditions etc.
 
 # 8. Result and discussion  
 
