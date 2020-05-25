@@ -1,5 +1,6 @@
 ## [Home](https://github.com/akshaips/GenomeAnalysis/wiki)  
-## Analysis  
+## [Project planning](https://github.com/akshaips/GenomeAnalysis/wiki/Project-planning)  
+## [Analysis](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis)    
 1. [Assembly](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#1-assembly)
 2. [Quality assessment (DNA assembly)](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#2-quality-assessment-dna-assembly)
 3. [Annotation](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#3-annotation)  
@@ -14,7 +15,7 @@
     9.2 [Comparative genomics](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#comparative-genomics)  
     9.3 [Annotation with other software, Blast2GO](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#annotation-with-other-software-blast2go)  
 
-## Question and Answers  
+## [Question and Answers](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers)    
   1. [FastQC](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#fastqc)  
   2. [Reads preprocessing](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#reads-preprocessing)  
   3. [Genome and Metagenome Assembly]()  
