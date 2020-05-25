@@ -52,3 +52,13 @@
 
 **9. Can you see any other letter appart from AGTC in your assembly? If so, what are those?**  
   There can be letters line N, K, Y, B etc. They represent ambiguous peaks at those positions, and polymorphism. It can be occurance due to more than 1 nucleotide at that position.  
+
+## Assembly evaluation  
+**1. What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)**  
+  N50 is defined as the smalled contig S in the sorted list of all the contigs, where the cumulative length of largest contig to contig S at least 50 % of the total length of the genome. This in N90 becomes 90% of the genome size. This is used to assess the quality of the assembly and larger the N50 and N90 are the number of contig decreases, which increases assembly quality.  There is no one shot answer for this, we need to consider the length of N50 to understand the quality of the assembly, the largest contig size to see the coverage on the reference genome, the total size of the genome and its completeness to compare with reference. It is best to analyse with all the features and plus with a reference genome if available.  
+  
+**2. How does your assembly compare with the reference assembly? What can have caused the differences?**  
+  The output assembly is little shorter than the reference, it can be due to stochastic seed in canu assembler. But the genome aligns completely with the reference, indicating that they are almost same.  
+  
+**3. Why do you think your assembly is better/worse than the public one?**  
+  There was a repeated sequence in my assembly in the end and has been removed. But it is still present in the paper one, hence mine is slightly better in this aspect. Otherwise all the regions look similar.  
