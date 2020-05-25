@@ -21,7 +21,7 @@
   3. [Genome and Metagenome Assembly](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#genome-and-metagenome-assembly)  
   4. [Assembly evaluation](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#assembly-evaluation)  
   5. [Annotation](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#annotation)  
-  6. [Homology search]()  
+  6. [Homology search](https://github.com/akshaips/GenomeAnalysis/wiki/Question-and-Answers#homology-search)  
   7. [Mapping]()  
   8. [Post-mapping analyses]()  
   9. [Read counting]()  
