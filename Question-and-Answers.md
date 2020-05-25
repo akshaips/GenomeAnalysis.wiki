@@ -24,3 +24,31 @@
   
 **4. What do the LEADING, TRAILING and SLIDINGWINDOW options do?**  
   They help to adjust the quality of bases allowed in the reads. For SLIDING WINDOW, it checks for quality over a window of specific number of bases specified and checks the score. If the score obtained is less than defined by the user, it cuts the reads at the point. The LEADING and TRAILING do the same at start and end of the reads. They cut the reads till the user defined score has reached for the base.  
+
+## Genome and Metagenome Assembly
+**1. What information can you get from the plots and reports given by the assembler (ifyou get any)?**  
+  There are multiple graphs output from canu. There are histograms for number of reads and read length in bins before and after correction, reads after and before trimming and deleted reads. Summary of all these are present inside the folder trimming.  
+
+**2. What intermediate steps generate informative output about the assembly?**  
+  The output containing trimming information and number of reads that are removed is one of the main informative intermediate step. The log files containing how many reads were further processed and used after each step of trimming is important, if were to tweak the parameters.  
+
+**3. How many contigs do you expect? How many do you obtain?**  
+  As per the paper data, there were supposed to be two contigs which is expected. But in the results there were 7 contigs, with largest one having almost equal number of bases as in the paper.  
+
+**4. What is the difference between a ‘contig’ and a ‘unitig’?**  
+  A contig consists of set of reads and overlap of all the reads, contig consists of one or more unitigs arranged in order. But unitig contain unique sequence up to repeat boundaries, with less than a read-length of repeat on each end. A good assembly include a large number of unitigs.  
+
+**5. What is the difference between a ‘contig’ and a ‘scaffold’?**  
+  A contig is a contiguous length of genomic sequence. A scaffold consist of contigs and gaps.  
+  
+**6. What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?**  
+  k-mers are subsequences of length k contained within a biological sequence and it is used to construct de Bruijn graph. Smaller k-mer length causes more overlap graphs and can identify even reads with small overlap, but which makes complicated de Bruijn graph to solve which is computationally expensive, a larger k-mer graph would decrease complexity of the de Bruijn graph and also can help cover the entire repeat region but would miss out region with small overlaps.   
+
+**7. Some assemblers can include a read-correction step before doing the assembly. What is this step doing?**  
+  This does removal of low quality reads and trimming of it. Which would help assembler to produce good quality assembly.
+
+**8. How different do different assemblers perform for the same data?**  
+  As well as the parameter changes obviously the result also changes. But even if the parameters are same, the initial seed which is chosen stochastically would result in changes in the final result.  
+
+**9. Can you see any other letter appart from AGTC in your assembly? If so, what are those?**  
+  There can be letters line N, K, Y, B etc. They represent ambiguous peaks at those positions, and polymorphism. It can be occurance due to more than 1 nucleotide at that position.  
