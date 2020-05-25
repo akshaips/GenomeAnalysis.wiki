@@ -26,7 +26,7 @@
   They help to adjust the quality of bases allowed in the reads. For SLIDING WINDOW, it checks for quality over a window of specific number of bases specified and checks the score. If the score obtained is less than defined by the user, it cuts the reads at the point. The LEADING and TRAILING do the same at start and end of the reads. They cut the reads till the user defined score has reached for the base.  
 
 ## Genome and Metagenome Assembly
-**1. What information can you get from the plots and reports given by the assembler (ifyou get any)?**  
+**1. What information can you get from the plots and reports given by the assembler (if you get any)?**  
   There are multiple graphs output from canu. There are histograms for number of reads and read length in bins before and after correction, reads after and before trimming and deleted reads. Summary of all these are present inside the folder trimming.  
 
 **2. What intermediate steps generate informative output about the assembly?**  
