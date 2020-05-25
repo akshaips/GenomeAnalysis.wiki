@@ -78,3 +78,16 @@
 
 **5. How can you evaluate the quality of the obtained functional annotation?**  
   The first method would be checking using consensus of all these methods (pfam, interpro, gene ontology, cluster of orthologes, eggnoger etc) to arrive at a conclusion. Or It can be done using comparing with known organism and doing a bi-directional blast to find the genes which hit both the ways. This validates the result of our genes.  
+
+## Homology search  
+**1. How relevant is the output format that you choose?**  
+  In my case, i used table format output of blast since the information needed was identity, coverage and gene id for analysis. This saves time to parse the output and get the result. But in some cases where alignment of the sequences are needed, appropriate output format has to be used. So choosing relevent output helps to parse the file and extract only the necessary information.  
+
+**2. How do the resulting hits vary when you change the minimum e-value?**  
+  The e-value determines how random the sequence was aligned with the target sequence. The lower it is the better. when minimum e-value is raised, it can cause to hit random region of the target sequence. To obtain more accurte result, the lower e-value has to be considered. For a smaller query sequence, the e-value might be higher due to random hits.  
+
+**3. How is the alignment score calculated?**  
+  The alignment scores are calculated using PAM and BLOSUM metrices for aminoacids. For gaps, there would be gap opening penalty and gap extension penalty (which is lower than opening penalty). Lower the alignment score, the better it is, since the hit region would be more identical/similar.  
+
+**4. How important is the number of threads when you blast against a database, or against a particular sequence?**  
+  The number of threads would split each blast search operation in each threads of the processer. This would enhance the speed of the blast output results. For instance, each sequence in the input file will be put in each thread for to search against the database.  
