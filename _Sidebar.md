@@ -1,4 +1,4 @@
-Analysis  
+## Analysis  
 1. [Assembly](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#1-assembly)
 2. [Quality assessment (DNA assembly)](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#2-quality-assessment-dna-assembly)
 3. [Annotation](https://github.com/akshaips/GenomeAnalysis/wiki/Analysis#3-annotation)  
