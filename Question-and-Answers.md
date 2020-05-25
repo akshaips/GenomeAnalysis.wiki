@@ -10,3 +10,17 @@
 
 **4. What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?**  
   In case of DNA, sample preparation and contamination would add a great chunk of low quality reads and insignificant data. But in case of RNA, it was seen that after trimming, the quality of the RNA improved to a great extend, suggesting that adaper region and primers added more to the low quality of the data. For DNA, this will cause low quality of assembly or coverage which can cause problem in further analysis like gene prediction, annotation etc. In case of RNA, since the reads were good, they were adequate for the analysis. In case of RNA, read count experiment does not need very high quality data, instead it just have to align with the genome.  
+
+## Reads preprocessing  
+**1. How many reads have been discarded after trimming?**  
+  204502 reads in case of DNA and 95726240 reads in case of RNA.  
+  
+**2. How can this affect your future analyses and results?**  
+  In case of DNA it increases the accuraty of assembly, due to removal of low quality reads. In case of RNA, there are many duplicates reads which are retained which says about the data being repetitive and have more coverage (unique reads = 35509742, duplicate reads = 356944074
+). Removal of low quality reads and adapters are much important for accurate analysis. But if the removal has caused some bias, would pose missing of genes or expression data, which is rare since these tools are well made to overcome such cases.  
+  
+**3. How is the quality of your data after trimming?**  
+  The Phred score of RNA reads improved from 20 to 28 and from the FastQC analysis it can be seen that most of the adapter has been ligated from the reads.  
+  
+**4. What do the LEADING, TRAILING and SLIDINGWINDOW options do?**  
+  They help to adjust the quality of bases allowed in the reads. For SLIDING WINDOW, it checks for quality over a window of specific number of bases specified and checks the score. If the score obtained is less than defined by the user, it cuts the reads at the point. The LEADING and TRAILING do the same at start and end of the reads. They cut the reads till the user defined score has reached for the base.  
