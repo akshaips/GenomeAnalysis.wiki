@@ -14,7 +14,7 @@ genomeSize is obtained from the paper and given as 2.5 million bases
 stopOnReadQuality Canu evaluates the quality of the reads to be too low and stops the assembly, to avoid this it is set to FALSE  
 maxThreads determines the number of threads used by the software for calculation_  
 
-There were 215276 raw reads with 2998404754 bases having a coverage of 1199.36x. After the quality check and trimming, there were 10774 reads with 132551771 bases having a coverage of 53.02. This shows that 95% of the data is omitted due to low quality, this my be due to experimental issues with sequencing and this was compensated by the large dataset which can cover the required genome size. 
+There were 215276 raw reads with 2998404754 bases having a coverage of 1199.36x. After the quality check and trimming, there were 10774 reads with 132551771 bases having a coverage of 53.02x. This shows that 95% of the data is omitted due to low quality, this my be due to experimental issues with sequencing and this was compensated by the large dataset which can cover the required genome size. 
 
 The final result contains 7 contigs, with largest one having 2567031 bases long. This is little shorter than the sequence from the article, which has 2569357 bases. The quality of the assembly is analysed in the later stages.
 
