@@ -91,3 +91,22 @@
 
 **4. How important is the number of threads when you blast against a database, or against a particular sequence?**  
   The number of threads would split each blast search operation in each threads of the processer. This would enhance the speed of the blast output results. For instance, each sequence in the input file will be put in each thread for to search against the database.  
+
+## Mapping  
+**1. What percentage of your reads map back to your contigs? Why do you think that is?**  
+  For continuous culture ~95% of the reads are mapped back to the contig but in batch culture around ~38% mapped back. This can be due to contamination in the cultures which gave less mapping back to the contigs. But there are other factors such as sample preparation which affected the result, which can be seen as the number of low quality reads ~8% in continous culture and ~232% in batch culture. Also there are ambiguous reads which also contributes to this problem.  
+
+**2. What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?**  
+  In eukaryotic organisms, there are intrones which causes gaps in the contigs while mapping the RNA reads back to it. There is another concern due to multiple splicing of proteins, which makes it harder also to map the RNA and get the proper count. This is not expected in case of prokaryotic organisms.   
+
+**3. What percentage of reads map to genes?**  
+  For continuous culture ~95% and for batch culture around ~38%.  
+
+**4. How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?**  
+  ~8.6 million reads did not map in continous culture and ~21.5 million reads in case of batch culture. This can mean that the sequence might have contamination, low quality reads and ambiguous reads. This changes as the experimental condition changes.  
+
+**5. What do you interpret from your read coverage differences across the genome?**  
+  It can be seen that most of the genes are expressed, but some are over and under expressed according to the condition. And some genes are exclusively expressed only in the particular condition.  
+
+**6. Do you see big differences between replicates?**  
+  There is change in the biological replicates but it does not differ much, but i contributes to the 9% of the changes in overall. The technical replicates which are considered are just copy of the same data, hence not considered for analysis.  
