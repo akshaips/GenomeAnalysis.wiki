@@ -158,19 +158,22 @@ _(Complete data from EGGNoG contains KEGG pathway data, Gene Ontology IDs etc. W
 Full results of the annotation is present in [here](https://github.com/akshaips/GenomeAnalysis/blob/master/Data/Blast_output/blast_mapping.txt). This will help in mapping differential expression data with the genome.  
 
 # 4. Synteny analysis  
-In this section, synteny of genes were analysed between _L. ferriphilum_ and _L. ferrooxidans_. From this it is possible to understand how the organisms have evolved differently. Full genome of both the organisms are used for the analysis. Satsuma2 was used to compare the synteny, from which it was visualized using MizBee.  
+In this section, synteny of genes were analysed between _L. ferriphilum_ and _L. ferrooxidans_. From this it is possible to understand how the organisms have evolved differently. Full genome of both the organisms are used for the analysis. Satsuma2 was used to compare the synteny, from which it was visualized using MizBee. Then
+synteny was then generated using Artemis. _L. ferriphilum_ genome is blasted against _L. ferrooxidans_, for generating the data input for Artemis.
 
-![mizbee LT_LF](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LF_mizbee.png) 
+![mizbee LT_LF](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LF_mizbee.png)  ![artemis LT_LF](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LF_artemis.png) 
 
-**Figure 5.** Mizbee graph for synteny between _L. ferriphilum_ and _L. ferrooxidans_.  
-
-Synteny was then generated using Artemis. _L. ferriphilum_ genome is blasted against _L. ferrooxidans_. This output is used for visualization  
-
-![mizbee LT_LF](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LF_artemis.png) 
-
-**Figure 6.** Artemis graph for synteny between _L. ferriphilum_ and _L. ferrooxidans_.  
+**Figure 5.** At first,Mizbee graph for synteny between _L. ferriphilum_ and _L. ferrooxidans_. Second is Synteny  graph using Aretemis. 
 
 From these images, it is easy to see the shuffling of genes between the two species. It is clear that the organisms have undergone good chunk of changes since they have split into two species. The blue lines in the artemis shows inversion of genes in the species.
+
+![mizbee LT_LTML04](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LFML04_synteny_mizbee.png) 
+ ![artemis LT_LTML04](https://github.com/akshaips/GenomeAnalysis/blob/master/images/LT_LFML04_synteny_artemis.png) 
+
+**Figure 6.** At first,Mizbee graph for synteny between _L. ferriphilum_ and _L. ferriphilum_ ML04 strain. Second is Synteny  graph using Aretemis. 
+ 
+The analysis shows that the genes are matching with the reverse strand of the _L. ferriphilum_ ML04. Which shows that the synteny is seen between these two strains, but there are some genes that are not matching.
+
 
 # 5. RNA quality assessment
 
